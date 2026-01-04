@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>End City - Cidade Inteligente</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="imagens/logos/logo.png"> <!-- Sua logo -->
+</head>
+<!--Bliblioteca panzoom-->
+<script src="https://unpkg.com/@panzoom/panzoom/dist/panzoom.min.js"></script>
+
+
+<body>
+
+    <!-- ================= CABEÇALHO ================= -->
+    <header>
+        <a href="homepage.html">
+            <img src="imagens/logos/logo.png" class="logo" alt="Logo da Cidade">
+        </a>
+
+        <h1>END CITY</h1>
+        <h2 class="slogan">A Cidade do Fim dos Seus Problemas</h2>
+
+        <a href="paginas_site/bankend.html" target="_blank" class="icone-banco">
+            <img src="imagens/logos/icone_banco.png" alt="Banco">
+        </a>
+
+        <!-- Barra com atalhos -->
+        <nav class="atalhos">
+            <ul>
+                <li><a href="#mapa">🗺 Mapa</a></li>
+                <li><a href="paginas_site/info_cidade.html">📜 Informações</a></li>
+                <li><a href="paginas_site/estruturas.html">🏗 Estruturas</a></li>
+                <li><a href="paginas_site/indicadores.html">📊 Indicadores</a></li>
+                <li> <a href="paginas_site/turismo.html">🧳 Turismo</a></li>
+                <li><a href="paginas_site/bankend.html">💳 Banco</a> </li>
+            </ul>
+        </nav>
+
+        <!-- Busca + tema -->
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Buscar...">
+            <button onclick="searchContent()">🔍</button>
+        </div>
+
+
+
+
+    </header>
+
+    <!-- ================= HISTÓRIA ================= -->
+    <section id="historia" class="secao">
+        <h2>Resumo da Cidade</h2>
+        <p>
+            <strong>End City — “A Cidade do Fim dos Seus Problemas”</strong> é uma cidade digital e autossustentável,
+            criada em julho de <strong>2024</strong> e localizada em <strong>Stewart Island, Nova Zelândia</strong>.
+            Com uma população que hoje foi projetada para <strong>pelo menos 300 habitantes</strong> e obtém<strong> 45
+                estruturas</strong> oficiais , End City integra infraestrutura urbana,
+            governança e economia em um único ecossistema: o <strong>BankEnd</strong> opera a moeda virtual oficial
+            <strong>EndCash (EC$)</strong>, enquanto indicadores e rankings são atualizados diretamente do banco de
+            dados.
+            A língua oficial é o <strong>inglês</strong>, e toda a cidade foi pensada para oferecer organização,
+            eficiência e qualidade de vida com transparência.
+        </p>
+
+
+
+        <h2>Necessidade atendida</h2>
+        <p class="subtexto">
+            Por que vale a pena morar em End City? Porque a cidade foi projetada para resolver dores reais do cotidiano.
+        </p>
+
+        <div class="grid-cards">
+            <div class="card-info destaque">
+                <h3>✅ O que End City resolve</h3>
+                <p>
+                    End City atende a necessidade de <strong>qualidade de vida com organização</strong>:
+                    uma cidade com serviços essenciais integrados, economia digital rastreável, infraestrutura
+                    sustentável,
+                    segurança 24h e governança transparente. O morador ganha tempo, previsibilidade e suporte real no
+                    dia a dia.
+                </p>
+            </div>
+
+            <div class="card-info destaque">
+                <h3>⚙️ Como isso acontece</h3>
+                <p>
+                    O sistema une <strong>infraestrutura + dados + economia</strong>.
+                    Investimentos e arrecadação alimentam indicadores; o BankEnd organiza transações e impostos; o mapa
+                    facilita acesso
+                    às estruturas e serviços.
+                </p>
+            </div>
+
+            <div class="card-info destaque">
+                <h3>🌱 Resultado</h3>
+                <p>
+                    Uma cidade mais eficiente, autossustentável e transparente — com foco em reduzir burocracia,
+                    melhorar serviços e
+                    elevar a qualidade de vida.
+                </p>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================= APRESENTAÇÃO ================= -->
+    <section id="apresentacao" class="secao">
+        <h2>Apresentação – Guia Turístico</h2>
+
+        <div class="carrossel">
+            <div class="slide">
+                <img src="imagens/estruturas/cachoeira.jpg" alt="Cachoeira de End City">
+                <h3>Cachoeira</h3>
+                <p>Área natural de lazer e descanso, com acesso controlado e preservação ambiental.</p>
+                <a class="slide-link" href="sites_estruturas/lazer_comunicacao/cachoeira.html">
+                    <span class="slide-cta">Abrir estrutura ➜</span>
+                </a>
+            </div>
+
+            <div class="slide">
+
+                <img src="imagens/estruturas/estadio.jpg" alt="Estádio de End City">
+                <h3>Estádio END CITY</h3>
+                <p>Complexo esportivo com campo, quadras e agenda de horários para uso comunitário.</p>
+                <a class="slide-link" href="sites_estruturas/lazer_comunicacao/estadio.html">
+                    <span class="slide-cta">Abrir estrutura ➜</span>
+                </a>
+            </div>
+
+            <div class="slide">
+                <img src="imagens/estruturas/praca.jpg" alt="Praça de End City">
+                <h3>Praça End</h3>
+                <p>Centro de convivência, área verde e ponto de descanso para moradores e visitantes.</p>
+                <a class="slide-link" href="sites_estruturas/lazer_comunicacao/praca.html">
+                    <span class="slide-cta">Abrir estrutura ➜</span>
+                </a>
+            </div>
+
+            <div class="slide">
+
+                <img src="imagens/estruturas/universidade.jpg" alt="Universidade de End City">
+                <h3>Universidade</h3>
+                <p>Formação e pesquisa com foco em tecnologia urbana, sustentabilidade e inovação.</p>
+                <a class="slide-link" href="sites_estruturas/educacao/universidade.html">
+                    <span class="slide-cta">Abrir estrutura ➜</span>
+                </a>
+            </div>
+
+            <!-- Adicionar mais slides conforme necessário -->
+            <button class="prev">◀️</button>
+            <button class="next">▶️</button>
+        </div>
+
+
+    </section>
+
+    <!-- ================= MAPA ================= -->
+    <section id="mapa" class="secao">
+        <h2>Mapa Interativo da Cidade</h2>
+
+        <!-- Divisao para icones de mapas por area-->
+        <div class="mapa-wrapper">
+            <div class="mapa-container">
+
+                <img src="imagens/estruturas/mapa.jpeg" alt="Mapa da Cidade" class="mapa">
+
+                <!--SAÚDE-->
+                <div class="icone-estrutura" style="top: 59%; left: 65%;">
+                    <a href="sites_estruturas/saude/farmacia.html">
+                        <img src="imagens/icones/FARMACIA.png" alt="Farmácia">
+                    </a>
+                    <span class="nome-estrutura">Farmácia</span>
+                </div>
+                <div class="icone-estrutura" style="top: 46%; left: 54%;">
+                    <a href="sites_estruturas/saude/hospital.html">
+                        <img src="imagens/icones/HOSPITAL.png" alt="Hospital">
+                    </a>
+                    <span class="nome-estrutura">Hospital</span>
+                </div>
+                <div class="icone-estrutura" style="top: 55%; left: 32%;">
+                    <a href="sites_estruturas/saude/industria_farmaceutica.html">
+                        <img src="imagens/icones/INDUSTRIA FARMACEUTICA.png" alt="Indústria Farmacêutica">
+                    </a>
+                    <span class="nome-estrutura">Indústria Farmacêutica</span>
+                </div>
+
+                <!--EDUCAÇÃO-->
+                <div class="icone-estrutura" style="top: 69%; left: 68%;">
+                    <a href="sites_estruturas/educacao/escola.html">
+                        <img src="imagens/icones/ESCOLA.png" alt="Escola">
+                    </a>
+                    <span class="nome-estrutura">Escola</span>
+                </div>
+                <div class="icone-estrutura" style="top: 47%; left: 61%;">
+                    <a href="sites_estruturas/educacao/universidade.html">
+                        <img src="imagens/icones/FACULDADE.png" alt="Universidade">
+                    </a>
+                    <span class="nome-estrutura">Universidade</span>
+                </div>
+                <div class="icone-estrutura" style="top: 54%; left: 60%;">
+                    <a href="sites_estruturas/educacao/biblioteca.html">
+                        <img src="imagens/icones/BIBLIOTECA.png" alt="Biblioteca">
+                    </a>
+                    <span class="nome-estrutura">Biblioteca</span>
+                </div>
+
+                <!--SEGURANÇA-->
+                <div class="icone-estrutura" style="top: 58%; left: 44%;">
+                    <a href="sites_estruturas/seguranca/delegacia.html">
+                        <img src="imagens/icones/DELEGACIA.png" alt="Delegacia">
+                    </a>
+                    <span class="nome-estrutura">Delegacia</span>
+                </div>
+                <div class="icone-estrutura" style="top: 61%; left: 49%;">
+                    <a href="sites_estruturas/seguranca/bombeiros.html">
+                        <img src="imagens/icones/BOMBEIROS.png" alt="Bombeiros">
+                    </a>
+                    <span class="nome-estrutura">Bombeiros</span>
+                </div>
+                <div class="icone-estrutura" style="top: 65%; left: 41%;">
+                    <a href="sites_estruturas/seguranca/central_monitoramento.html">
+                        <img src="imagens/icones/central de monitoramento.png" alt="Central de Monitoramento">
+                    </a>
+                    <span class="nome-estrutura">Monitoramento</span>
+                </div>
+                <div class="icone-estrutura" style="top: 66%; left: 43%;">
+                    <a href="sites_estruturas/seguranca/central_24h.html">
+                        <img src="imagens/icones/central 24h.png alt=" Central 24h">
+                    </a>
+                    <span class="nome-estrutura">Central 24h</span>
+                </div>
+                <div class="icone-estrutura" style="top: 61%; left: 71%;">
+                    <a href="sites_estruturas/seguranca/defesa_civil.html">
+                        <img src="imagens/icones/DEFESA CIVIL.png" alt="Defesa Civil">
+                    </a>
+                    <span class="nome-estrutura">Defesa Civil</span>
+                </div>
+
+                <!--INDÚSTRIAS ALIMENTÍCIAS-->
+                <div class="icone-estrutura" style="top: 8%; left: 35%;">
+                    <a href="sites_estruturas/producao_alimentos/fazenda_agricola.html">
+                        <img src="imagens/icones/FAZENDA AGICOLA.png" alt="fazenda agricola">
+                    </a>
+                    <span class="nome-estrutura">Fazenda agricola</span>
+                </div>
+                <div class="icone-estrutura" style="top: 19%; left: 25%;">
+                    <a href="sites_estruturas/producao_alimentos/fazenda_pecuaria.html">
+                        <img src="imagens/icones/FAZENDO PECUARIA.png" alt="fazenda pecuaria">
+                    </a>
+                    <span class="nome-estrutura">Fazenda pecuaria</span>
+                </div>
+                <div class="icone-estrutura" style="top: 25%; left: 81%;">
+                    <a href="sites_estruturas/producao_alimentos/industria_alimenticia.html">
+                        <img src="imagens/icones/INDUSTRIA ALIMENTICIA.png" alt="industria alimenticia">
+                    </a>
+                    <span class="nome-estrutura">Indústria alimentícia</span>
+                </div>
+                <div class="icone-estrutura" style="top: 47%; left: 75%;">
+                    <a href="sites_estruturas/producao_alimentos/mercado_central.html">
+                        <img src="imagens/icones/SUPERMERCADO.png" alt="Mercado Central">
+                    </a>
+                    <span class="nome-estrutura">Mercado Central</span>
+                </div>
+
+                <!--ENERGIA-->
+                <div class="icone-estrutura" style="top: 41%; left: 29%;">
+                    <a href="sites_estruturas/energia/usina_hidreletrica.html">
+                        <img src="imagens/icones/USINA HIDROELETRICA.png" alt="Usina Hidráulica">
+                    </a>
+                    <span class="nome-estrutura">Usina Hidráulica</span>
+                </div>
+                <div class="icone-estrutura" style="top: 49%; left: 19%;">
+                    <a href="sites_estruturas/energia/usina_eolica.html">
+                        <img src="imagens/icones/USINA DE ENERFIA EOLICA.png" alt="Energia Eólica">
+                    </a>
+                    <span class="nome-estrutura">Energia Eólica</span>
+                </div>
+                <div class="icone-estrutura" style="top: 60%; left: 35%;">
+                    <a href="sites_estruturas/energia/energia_cinetica.html">
+                        <img src="imagens/icones/USINA DE ENERGIA CINETICA.png" alt="Energia Cinética">
+                    </a>
+                    <span class="nome-estrutura">Energia Cinética</span>
+                </div>
+                <div class="icone-estrutura" style="top: 38%; left: 95%;">
+                    <a href="sites_estruturas/energia/usina_solar.html">
+                        <img src="imagens/icones/USINA DE PLACA SOLAR.png" alt="Usina Solar">
+                    </a>
+                    <span class="nome-estrutura">Usina Solar</span>
+                </div>
+
+                <!--TRANSPORTE-->
+                <div class="icone-estrutura" style="top: 44%; left: 93%;">
+                    <a href="sites_estruturas/transporte/terminal_urbano.html">
+                        <img src="imagens/icones/TERMINAL URBANO DE TRANSPORTES.png" alt="Terminal Urbano">
+                    </a>
+                    <span class="nome-estrutura">Terminal Urbano</span>
+                </div>
+                <div class="icone-estrutura" style="top: 48%; left: 95%;">
+                    <a href="sites_estruturas/transporte/oficina_mecanica.html">
+                        <img src="imagens/icones/MECANICA.png" alt="Oficina Mecânica">
+                    </a>
+                    <span class="nome-estrutura">Oficina</span>
+                </div>
+                <div class="icone-estrutura" style="top: 51%; left: 93%;">
+                    <a href="sites_estruturas/transporte/posto_eletrico.html">
+                        <img src="imagens/icones/POSTO ELETRICO.png" alt="Posto Elétrico">
+                    </a>
+                    <span class="nome-estrutura">Posto Elétrico</span>
+                </div>
+                <div class="icone-estrutura" style="top: 32%; left: 95%;">
+                    <a href="sites_estruturas/transporte/base_caminhoneiros.html">
+                        <img src="imagens/icones/PARADA DE CAMINHÕES.png" alt="Terminal de caminhões">
+                    </a>
+                    <span class="nome-estrutura">Terminal de caminhões</span>
+                </div>
+                <div class="icone-estrutura" style="top: 30%; left: 39%;">
+                    <a href="sites_estruturas/transporte/aeroporto.html">
+                        <img src="imagens/icones/AEROPORTO.png" alt="Aeroporto">
+                    </a>
+                    <span class="nome-estrutura">Aeroporto</span>
+                </div>
+
+                <!--COMÉRCIO E SERVIÇOS-->
+                <div class="icone-estrutura" style="top: 52%; left: 70%;">
+                    <a href="sites_estruturas/comercio/centro_comercial.html">
+                        <img src="imagens/icones/CENTRO DA CIDADE.png" alt="Centro da Cidade">
+                    </a>
+                    <span class="nome-estrutura">Centro da Cidade</span>
+                </div>
+                <div class="icone-estrutura" style="top: 42%; left: 79%;">
+                    <a href="sites_estruturas/comercio/restaurante.html">
+                        <img src="imagens/icones/RESTAURANTE.png" alt="Restaurante End">
+                    </a>
+                    <span class="nome-estrutura">Restaurante End</span>
+                </div>
+                <div class="icone-estrutura" style="top: 38%; left: 75%;">
+                    <a href="sites_estruturas/comercio/banco.html">
+                        <img src="imagens/icones/BANCO.png" alt="Banco">
+                    </a>
+                    <span class="nome-estrutura">Banco EndCash</span>
+                </div>
+                <div class="icone-estrutura" style="top: 40%; left: 79%;">
+                    <a href="sites_estruturas/comercio/correios.html">
+                        <img src="imagens/icones/CORREIOS.png" alt="Correios">
+                    </a>
+                    <span class="nome-estrutura">Correios</span>
+                </div>
+
+                <!--MORADIA-->
+                <div class="icone-estrutura" style="top: 73%; left: 55%;">
+                    <a href="sites_estruturas/moradia/Residencias.html">
+                        <img src="imagens/icones/RESIDENCIAS.png" alt=" Área Residencial">
+                    </a>
+                    <span class="nome-estrutura">Área Residencial</span>
+                </div>
+                <div class="icone-estrutura" style="top: 67%; left: 78%;">
+                    <a href="sites_estruturas/moradia/construtora.html">
+                        <img src="imagens/icones/CONSTRUTORA.png" alt="Construtora">
+                    </a>
+                    <span class="nome-estrutura">Construtora</span>
+                </div>
+
+                <!--MEIO AMBIENTE E LIMPEZA-->
+                <div class="icone-estrutura" style="top: 63%; left: 35%;">
+                    <a href="sites_estruturas/meio_ambiente/distribuidora_de_agua.html">
+                        <img src="imagens/icones/DISTRIBUIDORA_DE_ÁGUA.png" alt="Distribuidora de Água">
+                    </a>
+                    <span class="nome-estrutura">Distribuidora de Água</span>
+                </div>
+                <div class="icone-estrutura" style="top: 68%; left: 43%;">
+                    <a href="sites_estruturas/meio_ambiente/distribuidora_de_energia.html">
+                        <img src="imagens/icones/DISTRIBUIDORA_DE_ENERGIA.png" alt="Distribuidora de Energia">
+                    </a>
+                    <span class="nome-estrutura">Distribuidora de Energia</span>
+                </div>
+                <div class="icone-estrutura" style="top: 73%; left: 93%;">
+                    <a href="sites_estruturas/meio_ambiente/limpeza_publica.html">
+                        <img src="imagens/icones/RECICLAGEM.png" alt="Limpeza Pública">
+                    </a>
+                    <span class="nome-estrutura">Limpeza Pública</span>
+                </div>
+
+                <!--TECNOLOGIA E GOVERNANÇA-->
+                <div class="icone-estrutura" style="top: 43%; left: 39%;">
+                    <a href="sites_estruturas/tecnologia_governo/cartorio.html">
+                        <img src="imagens/icones/CARTORIO.png" alt="Cartório">
+                    </a>
+                    <span class="nome-estrutura">Cartório</span>
+                </div>
+                <div class="icone-estrutura" style="top: 34%; left: 52%;">
+                    <a href="sites_estruturas/tecnologia_governo/prefeitura.html">
+                        <img src="imagens/icones/PREFEITURA.png" alt="Prefeitura">
+                    </a>
+                    <span class="nome-estrutura">Prefeitura</span>
+                </div>
+                <div class="icone-estrutura" style="top: 30%; left: 65%;">
+                    <a href="sites_estruturas/tecnologia_governo/inovacao.html">
+                        <img src="imagens/icones/CENTRO DE TECNOLOGIA.png" alt="Centro de Inovação">
+                    </a>
+                    <span class="nome-estrutura">Centro de Inovação</span>
+                </div>
+                <div class="icone-estrutura" style="top: 48%; left: 42%;">
+                    <a href="sites_estruturas/tecnologia_governo/provedor_de_internet.html">
+                        <img src="imagens/icones/PROVEDOR DE INTERNET.png" alt="Provedora de Internet">
+                    </a>
+                    <span class="nome-estrutura">Provedora de Internet</span>
+                </div>
+                <div class="icone-estrutura" style="top: 45%; left: 33%;">
+                    <a href="sites_estruturas/tecnologia_governo/datacenter.html">
+                        <img src="imagens/icones/CENTRO DE DADOS.png" alt="DataCenter">
+                    </a>
+                    <span class="nome-estrutura">DataCenter</span>
+                </div>
+
+                <!--LAZER E COMUNICAÇÃO-->
+                <div class="icone-estrutura" style="top: 49%; left: 84%;">
+                    <a href="sites_estruturas/lazer_comunicacao/praca.html">
+                        <img src="imagens/icones/PARQUE.png" alt="Praça Central">
+                    </a>
+                    <span class="nome-estrutura">Praça</span>
+                </div>
+                <div class="icone-estrutura" style="top: 52%; left: 52%;">
+                    <a href="sites_estruturas/lazer_comunicacao/shopping.html">
+                        <img src="imagens/icones/SHOPPING.png" alt="Shopping">
+                    </a>
+                    <span class="nome-estrutura">Shopping</span>
+                </div>
+                <div class="icone-estrutura" style="top: 64%; left: 73%;">
+                    <a href="sites_estruturas/lazer_comunicacao/academia.html">
+                        <img src="imagens/icones/ACADEMIA.png" alt="Academia">
+                    </a>
+                    <span class="nome-estrutura">Academia</span>
+                </div>
+                <div class="icone-estrutura" style="top: 57%; left: 81%;">
+                    <a href="sites_estruturas/lazer_comunicacao/estadio.html">
+                        <img src="imagens/icones/ESTADIO.png" alt="Estádio ">
+                    </a>
+                    <span class="nome-estrutura">Estádio </span>
+                </div>
+                <div class="icone-estrutura" style="top: 36%; left: 80%;">
+                    <a href="sites_estruturas/lazer_comunicacao/radio_jornalismo.html">
+                        <img src="imagens/icones/JORNALISMO.png" alt="Rádio e Jornalismo">
+                    </a>
+                    <span class="nome-estrutura">Rádio-Jornalismo</span>
+                </div>
+                <div class="icone-estrutura" style="top: 19%; left: 93%;">
+                    <a href="sites_estruturas/lazer_comunicacao/cachoeira.html">
+                        <img src="imagens/icones/CACHOEIRA.png" alt="Cachoeira">
+                    </a>
+                    <span class="nome-estrutura">Cachoeira</span>
+                </div>
+                <div class="icone-estrutura" style="top: 11%; left: 77%;">
+                    <a href="sites_estruturas/lazer_comunicacao/pescaria.html">
+                        <img src="imagens/icones/AREA DE PESCA.png" alt="Área de pesca">
+                    </a>
+                    <span class="nome-estrutura">Área de pesca</span>
+                </div>
+
+            </div>
+        </div>
+
+
+        <p>Navegue pelo mapa, clique nos icones para ir na estrutura que deseja. .</p>
+        <a class="slide-link" href="paginas_site/estruturas.html">
+            <span class="slide-cta">Todas as estruturas ➜</span>
+        </a>
+        </div>
+    </section>
+
+    <!-- ================= INDICADORES ================= -->
+    <!--Integrando com o PHP/Dashboard-->
+
+    <section class="secao indicadores-intro">
+        <h2>Indicadores Principais</h2>
+
+        <div class="cards-indicadores">
+            <div class="card-indicador">
+                <h3>Investimento Total</h3>
+                <p id="kpi-investimento">—</p>
+            </div>
+
+            <div class="card-indicador">
+                <h3>Arrecadação Total</h3>
+                <p id="kpi-arrecadacao">—</p>
+            </div>
+
+            <div class="card-indicador">
+                <h3>População</h3>
+                <p id="kpi-populacao">—</p>
+            </div>
+
+            <div class="card-indicador">
+                <h3>Idade Média</h3>
+                <p id="kpi-idade-media">—</p>
+            </div>
+
+        </div>
+
+        <p>                                                                  </p>
+        <a class="slide-link" href="paginas_site/indicadores.html">
+            <span class="slide-cta">Todos os indicadores ➜</span>
+        </a>
+    </section>
+
+    <!-- ================= LEIS E REGRAS ================= -->
+    <section class="secao regras">
+        <h2>Leis e Regras de End City</h2>
+        <p class="subtexto">
+            End City funciona com regras claras para manter a organização, segurança e sustentabilidade da cidade.
+        </p>
+
+        <div class="grid-cards">
+            <div class="card-info">
+                <h3>💼 Vínculo obrigatório</h3>
+                <p>Para morar em End City é necessário ter vínculo empregatício em alguma estrutura da cidade.</p>
+            </div>
+
+            <div class="card-info">
+                <h3>🏛️ Imposto único (5%)</h3>
+                <p>Todos os moradores contribuem com 5% do salário. Isso cobre água, energia, internet, saneamento e
+                    manutenção.</p>
+            </div>
+
+            <div class="card-info">
+                <h3>💳 Economia digital (EndCash)</h3>
+                <p>Todas as transações internas são feitas via BankEnd usando a moeda digital oficial da cidade.</p>
+            </div>
+
+            <div class="card-info">
+                <h3>📜 Leis por votação</h3>
+                <p>Leis e decisões públicas são votadas digitalmente pela população e registradas no sistema da cidade.
+                </p>
+            </div>
+
+            <div class="card-info">
+                <h3>🌱 Sustentabilidade</h3>
+                <p>A cidade prioriza energia limpa, reciclagem, tratamento de água e autossuficiência alimentar.</p>
+            </div>
+
+            <div class="card-info">
+                <h3>🚨 Emergência 777</h3>
+                <p>Central 24h integrada com polícia, bombeiros, monitoramento e defesa civil.</p>
+            </div>
+        </div>
+
+        <div class="cta-linha">
+            <a class="btn-cta" href="paginas_site/info_cidade.html">Ver informações completas</a>
+        </div>
+    </section>
+
+
+    <!-- ================= ECONOMIA (RESUMO) ================= -->
+    <section class="secao economia">
+        <h2>Como funciona a economia</h2>
+        <p class="subtexto">
+            Um resumo do fluxo econômico de End City. Tudo é rastreável e conectado aos indicadores da cidade.
+        </p>
+
+        <div class="grid-cards">
+            <div class="card-info ">
+                <h3>🏦 BankEnd (App do Morador)</h3>
+                <p>Moradores consultam saldo, transferem EndCash, pagam imposto e acompanham o extrato.</p>
+            </div>
+
+            <div class="card-info">
+                <h3>📈 Investimentos</h3>
+                <p>Qualquer pessoa pode investir em áreas da cidade (Saúde, Educação, Energia...) e o dashboard é
+                    atualizado.</p>
+            </div>
+
+            <div class="card-info">
+                <h3>💰 Salários e Patrimônio</h3>
+                <p>Moradores recebem salários ligados às estruturas. Patrimônio e renda influenciam os rankings e
+                    análises.</p>
+            </div>
+
+            <div class="card-info">
+                <h3>🧾 Imposto automático</h3>
+                <p>O imposto (5%) é calculado com base no salário e entra para a Prefeitura, financiando serviços
+                    essenciais.</p>
+            </div>
+
+            <div class="card-info">
+                <h3>📊 Indicadores em tempo real</h3>
+                <p>Os números da cidade vêm do banco de dados (MySQL) e aparecem em gráficos e rankings no painel.</p>
+            </div>
+
+            <div class="card-info">
+                <h3>🔎 Transparência</h3>
+                <p>Movimentações ficam registradas em transações (extrato), permitindo auditoria do fluxo econômico.</p>
+            </div>
+        </div>
+
+        <div class="cta-dupla">
+            <a class="btn-cta" href="paginas_site/indicadores.html">Abrir Dashboard</a>
+            <a class="btn-cta secundario" href="paginas_site/bankend.html">Acessar BankEnd</a>
+        </div>
+    </section>
+
+
+    <!-- ================= CRÉDITOS (RESUMO) ================= -->
+    <section class="secao creditos">
+        <h2>Créditos do Projeto</h2>
+        <p class="subtexto">
+            End City é um projeto acadêmico de simulação urbana digital, com economia, indicadores e infraestrutura.
+        </p>
+
+        <div class="card-info">
+            <p style="margin:0;">
+                Desenvolvido estrategicamente com apoio de ferramentas web (HTML/CSS/JS), banco de dados
+                (MySQL) e API em PHP.
+            </p>
+
+            <div class="cta-linha" style="margin-top:12px;">
+                <a class="btn-cta secundario" href="paginas_site/creditos.html">Ver créditos completos</a>
+            </div>
+        </div>
+    </section>
+
+    <!--Integrando com o Java Script-->
+    <script src="script.js"></script>
+    <script src="javascript/homepage_kpi.js"></script>
+
+
+</body>
+
+<!--Seção para informações finais do site-->
+<section class="redes_sociais">
+    <!-- Blog -->
+    <div class="blog">
+        <p>© 2025 End City • Sistema Urbano Digital • Versão 1.0</p>
+        <img src="imagens/logos/logo.png" alt="logo">
+    </div>
+</section>
+
+</html>

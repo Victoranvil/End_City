@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escola Municipal End City - End City</title>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="../../CSS/estruturas.css">
+    <link rel="icon" href="../../imagens/logos/logo.png">
+</head>
+<body>
+
+<!-- ================= CABEÇALHO DA PÁGINA INTERNA ================= -->
+<header class="header-interno">
+
+    <!-- LOGO -->
+    <div class="logo-container">
+        <a href="../../homepage.html">
+            <img src="../../imagens/logos/logo.png" class="logo" alt="Logo da Cidade">
+        </a>
+        <h1>Escola Municipal End City</h1>
+    </div>
+
+    <div class="acoes-header">
+
+        <!-- Busca + tema -->
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Buscar...">
+            <button onclick="searchContent()">🔍</button>
+        </div>
+
+        <!-- Botão modo escuro -->
+        <button id="toggle-theme" class="theme-btn">🌙</button>
+
+        <!-- Botão voltar -->
+        <a href="../../homepage.html" class="btn-voltar">⬅ Voltar</a>
+    </div>
+</header>
+
+
+<!-- ================= IMAGEM DA ESTRUTURA ================= -->
+<section class="secao imagem-estrutura">
+    <img src="../../imagens/estruturas/escola.jpg" alt="Imagem de Escola Municipal End City">
+</section>
+
+
+<!-- ================= RESUMO ================= -->
+<section class="secao resumo">
+    <h2>Sobre a Escola</h2>
+    <p>
+        A <strong>Escola Municipal</strong> garante educação básica completa para crianças e adolescentes, com foco em tecnologia, sustentabilidade e cidadania digital.
+    </p>
+    <p>
+        Os materiais didáticos são importados e complementados por uma plataforma interna de aprendizagem conectada ao Data Center da cidade.
+    </p>
+</section>
+
+
+<!-- ================= INFORMAÇÕES GERAIS ================= -->
+<section class="secao informacoes">
+    <h2>Informações da Estrutura</h2>
+
+    <ul>
+        <li><strong>Endereço:</strong> Rua do Conhecimento, nº 20 – Setor Educacional</li>
+        <li><strong>Dono:</strong> Secretaria de Educação de End City</li>
+        <li><strong>Horário:</strong> 07h às 17h</li>
+        <li><strong>Metodologia:</strong> Ensino híbrido (presencial + digital)</li>
+    </ul>
+</section>
+
+
+<!-- ================= SERVIÇOS ================= -->
+<section class="secao servicos">
+    <h2>Serviços Disponíveis</h2>
+    <ul>
+        <li>Ensino fundamental e médio</li>
+        <li>Laboratório de informática</li>
+        <li>Atividades esportivas</li>
+        <li>Apoio pedagógico</li>
+        <li>Projetos de sustentabilidade</li>
+    </ul>
+</section>
+
+    <!-- ================= DADOS OFICIAIS (BANCO DE DADOS) ================= -->
+    <section class="secao dados-db" data-estrutura-id="4">
+        <h2>Dados oficiais (Banco de Dados)</h2>
+
+        <div class="grid-cards">
+            <div class="card-info">
+                <h3>🏷️ Área</h3>
+                <p id="db-area">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>💰 Investimento</h3>
+                <p id="db-investimento">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>🏦 Arrecadação</h3>
+                <p id="db-arrecadacao">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👥 Funcionários (Planejado)</h3>
+                <p id="db-func-planejados">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👤 Funcionários (Reais)</h3>
+                <p id="db-func-reais">Carregando...</p>
+            </div>
+
+            <div class="card-info destaque">
+                <h3>📌 Status</h3>
+                <p id="db-status">Carregando...</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="secao">
+        <h2>Funcionários</h2>
+        <div id="lista-moradores-estrutura">
+            <p>Carregando...</p>
+        </div>
+    </section>
+
+<!-- ================= RODAPÉ ================= -->
+<footer class="footer">
+    © 2025 End City – Escola Municipal End City
+</footer>
+
+<!-- Script -->
+<script src="../../script.js"></script>
+<script src="../../javascript/estrutura.js"></script>
+
+</body>
+</html>

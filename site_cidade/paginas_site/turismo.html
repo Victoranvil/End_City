@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Turismo — End City</title>
+
+  <link rel="icon" href="../imagens/logos/logo.png" />
+  <link rel="stylesheet" href="../style.css" />
+
+  <style>
+    /* ===== Turismo (extra) ===== */
+    .hero-turismo{
+      background: linear-gradient(135deg, rgba(0,160,172,.18), rgba(0,0,0,0)), #ffffff;
+      border-radius: 16px;
+      padding: 24px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.08);
+      margin-top: 14px;
+    }
+    .hero-turismo .grid{
+      display:grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 18px;
+      align-items: center;
+    }
+    .hero-turismo h1{ margin: 0 0 10px; font-size: 40px; }
+    .hero-turismo p{ margin: 0; opacity: .9; line-height: 1.5; }
+    .chips{
+      display:flex; flex-wrap:wrap; gap:10px; margin-top: 14px;
+    }
+    .chip{
+      background:#f2fbfc;
+      border:1px solid rgba(0,160,172,.25);
+      padding: 8px 12px;
+      border-radius: 999px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    .card-box{
+      background: #fff;
+      border-radius: 16px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.08);
+      overflow:hidden;
+      border: 1px solid rgba(0,0,0,.06);
+    }
+    .card-box header{
+      background: #00a0ac;
+      color:#fff;
+      padding: 14px 18px;
+      display:flex;
+      justify-content: space-between;
+      align-items:center;
+      gap: 10px;
+    }
+    .card-box header h2{ margin:0; font-size: 18px; }
+    .card-box .content{ padding: 16px 18px; }
+
+    .form-grid{
+      display:grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .form-grid .full{ grid-column: 1 / -1; }
+    label{ font-weight: 700; font-size: 13px; display:block; margin-bottom: 6px; }
+    input, select{
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid rgba(0,0,0,.18);
+      outline: none;
+      background:#fff;
+    }
+    input:focus, select:focus{ border-color:#00a0ac; box-shadow: 0 0 0 3px rgba(0,160,172,.12); }
+
+    .actions{
+      display:flex; gap:10px; flex-wrap:wrap;
+      margin-top: 12px;
+    }
+    .btn{
+      cursor:pointer;
+      border:none;
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-weight: 800;
+      background:#00a0ac;
+      color:#fff;
+    }
+    .btn.sec{ background:#111; }
+    .btn.ghost{
+      background:#fff;
+      color:#00a0ac;
+      border: 1px solid rgba(0,160,172,.4);
+    }
+    .hint{
+      margin-top: 10px;
+      font-size: 13px;
+      opacity:.85;
+    }
+
+    .results{
+      display:grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .flight{
+      border: 1px solid rgba(0,0,0,.08);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display:flex;
+      justify-content: space-between;
+      align-items:center;
+      gap: 10px;
+      background: #fff;
+    }
+    .flight .meta{ display:flex; flex-direction:column; gap:4px; }
+    .flight strong{ font-size: 15px; }
+    .flight small{ opacity:.8; }
+    .price{
+      font-weight: 900;
+      font-size: 16px;
+      white-space: nowrap;
+    }
+
+    .grid-atracoes{
+      display:grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .atracao{
+      padding: 14px;
+      border-radius: 16px;
+      border: 1px solid rgba(0,0,0,.08);
+      background: #fff;
+      box-shadow: 0 8px 18px rgba(0,0,0,.06);
+    }
+    .atracao h3{ margin: 0 0 8px; }
+    .atracao p{ margin: 0 0 10px; opacity:.9; }
+    .atracao a{
+      display:inline-block;
+      margin-top: 6px;
+      font-weight: 800;
+      color:#00a0ac;
+      text-decoration:none;
+    }
+    .atracao a:hover{ text-decoration: underline; }
+
+    .toast{
+      margin-top: 10px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      border: 1px solid rgba(0,160,172,.25);
+      background: #f2fbfc;
+      display:none;
+      font-weight: 700;
+    }
+
+    @media (max-width: 980px){
+      .hero-turismo .grid{ grid-template-columns: 1fr; }
+      .grid-atracoes{ grid-template-columns: 1fr; }
+      .form-grid{ grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- botão voltar (você já usa no script.js, então ele vai aparecer automaticamente) -->
+
+  <header class="header-interno" style="background:#00a0ac;color:#fff;padding:18px 0;">
+    <div style="max-width:1100px;margin:0 auto;padding:0 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;">
+      <div style="display:flex;align-items:center;gap:12px;">
+        <a href="../homepage.html" style="display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;">
+          <img src="../imagens/logos/logo.png" alt="Logo" style="width:44px;height:44px;border-radius:50%;background:#fff;padding:4px;">
+          <div>
+            <div style="font-weight:900;line-height:1;">End City</div>
+            <div style="opacity:.9;font-size:13px;">Turismo & Visitação</div>
+          </div>
+        </a>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:10px;">
+    
+        <a href="../homepage.html" class="btn-voltar" style="background:#111;color:#fff;padding:10px 12px;border-radius:12px;text-decoration:none;font-weight:900;">⬅ Home</a>
+      </div>
+    </div>
+  </header>
+
+  <main style="max-width:1100px;margin:18px auto 60px;padding:0 16px;">
+
+    <section class="hero-turismo">
+      <div class="grid">
+        <div>
+          <h1>Visite End City ✈️</h1>
+          <p>
+            A “Cidade do Fim dos Seus Problemas” foi pensada para ser eficiente, segura e transparente — com economia digital,
+            indicadores em tempo real e 45 estruturas conectadas ao sistema urbano.
+          </p>
+          <div class="chips">
+            <span class="chip">📍 Stewart Island (NZ)</span>
+            <span class="chip">💱 Moeda: EndCash (EC$)</span>
+            <span class="chip">🏙️ 45 estruturas</span>
+            <span class="chip">📊 Dashboards ao vivo</span>
+          </div>
+        </div>
+
+        <div class="card-box">
+          <header>
+            <h2>Simulador de Passagens</h2>
+            <span style="opacity:.9;font-weight:700;">(demo acadêmica)</span>
+          </header>
+          <div class="content">
+            <form id="form-voo">
+              <div class="form-grid">
+                <div>
+                  <label for="origem">Origem</label>
+                  <select id="origem" required>
+                    <option value="">Selecione…</option>
+                    <option>São Paulo (GRU)</option>
+                    <option>Rio de Janeiro (GIG)</option>
+                    <option>Belo Horizonte (CNF)</option>
+                    <option>Curitiba (CWB)</option>
+                    <option>Porto Alegre (POA)</option>
+                    <option>Lisboa (LIS)</option>
+                    <option>Nova York (JFK)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="destino">Destino</label>
+                  <select id="destino" required>
+                    <option>End City (ECY)</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="ida">Data de ida</label>
+                  <input id="ida" type="date" required />
+                </div>
+
+                <div>
+                  <label for="volta">Data de volta</label>
+                  <input id="volta" type="date" required />
+                </div>
+
+                <div>
+                  <label for="passageiros">Passageiros</label>
+                  <select id="passageiros">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                  </select>
+                </div>
+
+                <div>
+                  <label for="classe">Classe</label>
+                  <select id="classe">
+                    <option value="economy">Econômica</option>
+                    <option value="premium">Premium</option>
+                    <option value="business">Executiva</option>
+                  </select>
+                </div>
+
+                <div class="full">
+                  <label for="email">Email (para enviar a reserva)</label>
+                  <input id="email" type="email" placeholder="seuemail@exemplo.com" required />
+                </div>
+              </div>
+
+              <div class="actions">
+                <button class="btn" type="submit">Buscar voos</button>
+                <button class="btn ghost" type="button" id="btn-limpar-voos">Limpar</button>
+              </div>
+
+              <div class="hint">
+                * Esta “compra” é apenas uma simulação para apresentação do projeto (não há cobrança real).
+              </div>
+
+              <div class="toast" id="toast"></div>
+              <div class="results" id="lista-voos"></div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" style="margin-top:18px;">
+      <h2>Roteiros recomendados</h2>
+      <p class="subtexto">
+        Rotas prontas para você conhecer o essencial — com links direto para as páginas das estruturas.
+      </p>
+
+      <div class="grid-atracoes">
+        <div class="atracao">
+          <h3>🌿 Natureza & Relax</h3>
+          <p>Cachoeira pública, área de pesca e praça central para um dia leve.</p>
+          <a href="../sites_estruturas/lazer_comunicacao/cachoeira.html">Abrir Cachoeira →</a><br>
+          <a href="../sites_estruturas/lazer_comunicacao/pescaria.html">Abrir Área de Pesca →</a>
+        </div>
+
+        <div class="atracao">
+          <h3>🏟️ Esporte & Eventos</h3>
+          <p>Estádio com modalidades e academia municipal com estrutura completa.</p>
+          <a href="../sites_estruturas/lazer_comunicacao/estadio.html">Abrir Estádio →</a><br>
+          <a href="../sites_estruturas/lazer_comunicacao/academia.html">Abrir Academia →</a>
+        </div>
+
+        <div class="atracao">
+          <h3>🏙️ Centro & Compras</h3>
+          <p>Centro comercial, shopping e restaurante oficial da cidade.</p>
+          <a href="../sites_estruturas/comercio/centro_comercial.html">Abrir Centro Comercial →</a><br>
+          <a href="../sites_estruturas/lazer_comunicacao/shopping.html">Abrir Shopping →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao" style="margin-top:18px;">
+      <div class="card-box">
+        <header>
+          <h2>Guia rápido do visitante</h2>
+          <span style="opacity:.9;font-weight:700;">o que fazer ao chegar</span>
+        </header>
+        <div class="content">
+          <div class="form-grid">
+            <div>
+              <strong>1) Chegada</strong>
+              <p style="margin:8px 0 0;opacity:.9;">
+                Entrada pela estrutura de transporte e orientação turística digital.
+              </p>
+              <a href="../sites_estruturas/transporte/aeroporto.html" style="font-weight:900;color:#00a0ac;text-decoration:none;">Abrir Aeroporto →</a>
+            </div>
+            <div>
+              <strong>2) Alimentação</strong>
+              <p style="margin:8px 0 0;opacity:.9;">
+                Mercado central e restaurante oficial com cardápio local.
+              </p>
+              <a href="../sites_estruturas/producao_alimentos/mercado_central.html" style="font-weight:900;color:#00a0ac;text-decoration:none;">Abrir Mercado Central →</a>
+            </div>
+            <div>
+              <strong>3) Segurança</strong>
+              <p style="margin:8px 0 0;opacity:.9;">
+                Central 24h integra emergências no “Disque 200”.
+              </p>
+              <a href="../sites_estruturas/seguranca/central_24h.html" style="font-weight:900;color:#00a0ac;text-decoration:none;">Abrir Central 24h →</a>
+            </div>
+            <div>
+              <strong>4) Conectividade</strong>
+              <p style="margin:8px 0 0;opacity:.9;">
+                Internet pública e serviços digitais integrados ao sistema.
+              </p>
+              <a href="../sites_estruturas/tecnologia_governo/provedor_de_internet.html" style="font-weight:900;color:#00a0ac;text-decoration:none;">Abrir Provedora →</a>
+            </div>
+          </div>
+
+          
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="../script.js"></script>
+  <script src="../javascript/turismo.js"></script>
+</body>
+</html>

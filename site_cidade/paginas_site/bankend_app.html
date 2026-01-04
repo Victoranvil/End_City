@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BankEnd • App do Morador</title>
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <header class="header-interno">
+    <div class="logo-container">
+      <a href="bankend.html">
+        <img src="../imagens/logos/logo.png" class="logo" alt="Logo End City">
+      </a>
+      <h1>BankEnd • App</h1>
+    </div>
+
+    
+  </header>
+
+  <section class="secao resumo">
+    <h2 id="app-boasvindas">Minha Conta</h2>
+
+    <div class="cards-indicadores">
+      <div class="card-indicador destaque">
+        <h3>Saldo (EndCash)</h3>
+        <p id="app-saldo">—</p>
+      </div>
+
+      <div class="card-indicador">
+        <h3>Salário</h3>
+        <p id="app-salario">—</p>
+      </div>
+
+      <div class="card-indicador">
+        <h3>Imposto (5%)</h3>
+        <p id="app-imposto-prev">—</p>
+        <button class="theme-btn" id="btn-pagar-imposto" style="margin-top:10px;">Pagar agora</button>
+        <p id="imposto-msg" style="margin-top:10px;"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="secao">
+    <h2>Transferir</h2>
+    <div class="card-indicador">
+      <label>CPF destino</label><br>
+      <input id="tr-cpf" type="text" placeholder="000.000.000-00" style="width:100%;padding:10px;margin:8px 0;">
+      <label>Valor</label><br>
+      <input id="tr-valor" type="number" min="1" step="1" placeholder="Ex: 200" style="width:100%;padding:10px;margin:8px 0;">
+      <button class="theme-btn" id="btn-transferir">Transferir</button>
+      <p id="tr-msg" style="margin-top:10px;"></p>
+    </div>
+  </section>
+
+  <section class="secao">
+    <h2>Extrato (últimas 30)</h2>
+    <div class="card-indicador" id="app-extrato" style="font-size:14px;">
+      Carregando...
+    </div>
+  </section>
+
+  <footer class="footer">
+    © 2025 End City – BankEnd
+  </footer>
+
+  <script src="../script.js"></script>
+  <script src="../javascript/bankend.js"></script>
+</body>
+</html>

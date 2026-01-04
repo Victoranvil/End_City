@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Municipal de End City - End City</title>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="../../CSS/estruturas.css">
+    <link rel="icon" href="../../imagens/logos/logo.png">
+</head>
+
+<body>
+
+    <!-- ================= CABEÇALHO DA PÁGINA INTERNA ================= -->
+    <header class="header-interno">
+
+        <!-- LOGO -->
+        <div class="logo-container">
+            <a href="../../homepage.html">
+                <img src="../../imagens/logos/logo.png" class="logo" alt="Logo da Cidade">
+            </a>
+            <h1>Biblioteca Municipal de End City</h1>
+        </div>
+
+        <div class="acoes-header">
+
+            <!-- Busca + tema -->
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Buscar...">
+                <button onclick="searchContent()">🔍</button>
+            </div>
+
+            <!-- Botão modo escuro -->
+            <button id="toggle-theme" class="theme-btn">🌙</button>
+
+            <!-- Botão voltar -->
+            <a href="../../homepage.html" class="btn-voltar">⬅ Voltar</a>
+        </div>
+    </header>
+
+
+    <!-- ================= IMAGEM DA ESTRUTURA ================= -->
+    <section class="secao imagem-estrutura">
+        <img src="../../imagens/estruturas/biblioteca.jpg" alt="Imagem de Biblioteca Municipal de End City">
+    </section>
+
+
+    <!-- ================= RESUMO ================= -->
+    <section class="secao resumo">
+        <h2>Sobre a Biblioteca</h2>
+        <p>
+            A <strong>Biblioteca Municipal</strong> é um espaço público de leitura, estudo e acesso à informação, com
+            acervo físico e digital.
+        </p>
+        <p>
+            O local também oferece computadores e tablets gratuitos para moradores, além de salas silenciosas e eventos
+            culturais.
+        </p>
+    </section>
+
+
+    <!-- ================= INFORMAÇÕES GERAIS ================= -->
+    <section class="secao informacoes">
+        <h2>Informações da Estrutura</h2>
+
+        <ul>
+            <li><strong>Endereço:</strong> Praça do Saber, nº 5 – Centro</li>
+            <li><strong>Dono:</strong> Secretaria de Cultura e Educação</li>
+            <li><strong>Horário:</strong> 09h às 19h</li>
+            <li><strong>Acesso digital:</strong> Wi‑Fi público e terminais de consulta</li>
+        </ul>
+    </section>
+
+    <!-- ================= SERVIÇOS ================= -->
+    <section class="secao servicos">
+        <h2>Serviços Disponíveis</h2>
+        <ul>
+            <li>Empréstimo de livros</li>
+            <li>Acesso a computadores/tablets</li>
+            <li>Sala de estudos</li>
+            <li>Impressões e pesquisa.s</li>
+            <li>Eventos e clubes de leitura</li>
+        </ul>
+    </section>
+
+
+    <!-- ================= DADOS OFICIAIS (BANCO DE DADOS) ================= -->
+    <section class="secao dados-db" data-estrutura-id="6">
+        <h2>Dados oficiais (Banco de Dados)</h2>
+
+        <div class="grid-cards">
+            <div class="card-info">
+                <h3>🏷️ Área</h3>
+                <p id="db-area">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>💰 Investimento</h3>
+                <p id="db-investimento">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>🏦 Arrecadação</h3>
+                <p id="db-arrecadacao">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👥 Funcionários (Planejado)</h3>
+                <p id="db-func-planejados">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👤 Funcionários (Reais)</h3>
+                <p id="db-func-reais">Carregando...</p>
+            </div>
+
+            <div class="card-info destaque">
+                <h3>📌 Status</h3>
+                <p id="db-status">Carregando...</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="secao">
+        <h2>Funcionários</h2>
+        <div id="lista-moradores-estrutura">
+            <p>Carregando...</p>
+        </div>
+    </section>
+
+
+
+    <!-- ================= RODAPÉ ================= -->
+    <footer class="footer">
+        © 2025 End City – Biblioteca Municipal de End City
+    </footer>
+
+    <!-- Script -->
+    <script src="../../script.js"></script>
+    <script src="../../javascript/estrutura.js"></script>
+
+</body>
+
+</html>

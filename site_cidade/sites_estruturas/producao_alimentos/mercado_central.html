@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mercado Central de End City - End City</title>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="../../CSS/estruturas.css">
+    <link rel="icon" href="../../imagens/logos/logo.png">
+</head>
+<body>
+
+<!-- ================= CABEÇALHO DA PÁGINA INTERNA ================= -->
+<header class="header-interno">
+
+    <!-- LOGO -->
+    <div class="logo-container">
+        <a href="../../homepage.html">
+            <img src="../../imagens/logos/logo.png" class="logo" alt="Logo da Cidade">
+        </a>
+        <h1>Mercado Central de End City</h1>
+    </div>
+
+    <div class="acoes-header">
+
+        <!-- Busca + tema -->
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Buscar...">
+            <button onclick="searchContent()">🔍</button>
+        </div>
+
+        <!-- Botão modo escuro -->
+        <button id="toggle-theme" class="theme-btn">🌙</button>
+
+        <!-- Botão voltar -->
+        <a href="../../homepage.html" class="btn-voltar">⬅ Voltar</a>
+    </div>
+</header>
+
+
+<!-- ================= IMAGEM DA ESTRUTURA ================= -->
+<section class="secao imagem-estrutura">
+    <img src="../../imagens/estruturas/mercado_central.jpg" alt="Imagem de Mercado Central de End City">
+</section>
+
+
+<!-- ================= RESUMO ================= -->
+<section class="secao resumo">
+    <h2>Sobre o Mercado Central</h2>
+    <p>
+        O <strong>Mercado Central</strong> é o principal ponto de compra de alimentos e produtos essenciais, com foco em itens produzidos na cidade.
+    </p>
+    <p>
+        A operação integra estoque, logística e preços justos para moradores.
+    </p>
+</section>
+
+
+<!-- ================= INFORMAÇÕES GERAIS ================= -->
+<section class="secao informacoes">
+    <h2>Informações da Estrutura</h2>
+
+    <ul>
+        <li><strong>Endereço:</strong> Avenida do Abastecimento, nº 2 – Centro</li>
+        <li><strong>Gestão:</strong> Secretaria de Comércio e Serviços</li>
+        <li><strong>Horário:</strong> 07h às 21h</li>
+        <li><strong>Pagamento:</strong> EndCash (EC$)</li>
+    </ul>
+</section>
+
+
+
+<!-- ================= SERVIÇOS ================= -->
+<section class="secao servicos">
+    <h2>Serviços Disponíveis</h2>
+    <ul>
+        <li>Venda de alimentos</li>
+        <li>Controle de preços</li>
+        <li>Distribuição interna</li>
+        <li>Programas de cesta básica</li>
+    </ul>
+</section>
+
+    <!-- ================= DADOS OFICIAIS (BANCO DE DADOS) ================= -->
+    <section class="secao dados-db" data-estrutura-id="15">
+        <h2>Dados oficiais (Banco de Dados)</h2>
+
+        <div class="grid-cards">
+            <div class="card-info">
+                <h3>🏷️ Área</h3>
+                <p id="db-area">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>💰 Investimento</h3>
+                <p id="db-investimento">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>🏦 Arrecadação</h3>
+                <p id="db-arrecadacao">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👥 Funcionários (Planejado)</h3>
+                <p id="db-func-planejados">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👤 Funcionários (Reais)</h3>
+                <p id="db-func-reais">Carregando...</p>
+            </div>
+
+            <div class="card-info destaque">
+                <h3>📌 Status</h3>
+                <p id="db-status">Carregando...</p>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="secao">
+        <h2>Funcionários</h2>
+        <div id="lista-moradores-estrutura">
+            <p>Carregando...</p>
+        </div>
+    </section>
+
+<!-- ================= RODAPÉ ================= -->
+<footer class="footer">
+    © 2025 End City – Mercado Central de End City
+</footer>
+
+<!-- Script -->
+<script src="../../script.js"></script>
+<script src="../../javascript/estrutura.js"></script>
+
+</body>
+</html>

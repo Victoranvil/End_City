@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guia de Apresentação — End City</title>
+
+  <!-- Reaproveite seus estilos -->
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../imagens/logos/logo.png">
+
+  <style>
+    /* Ajustes leves só pra essa página */
+    .ap-wrap { max-width: 1100px; margin: 0 auto; padding: 20px; }
+    .ap-hero { text-align: center; padding: 18px 14px; }
+    .ap-hero h1 { margin: 0; font-size: 34px; }
+    .ap-hero p { margin: 10px auto 0; max-width: 900px; opacity: .9; }
+
+    .ap-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 18px;
+    }
+
+    .ap-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 16px;
+      box-shadow: 0 10px 30px rgba(0,0,0,.08);
+      border: 1px solid rgba(0,0,0,.06);
+    }
+
+    .ap-card h3 { margin: 0 0 10px; }
+    .ap-card p { margin: 0 0 12px; line-height: 1.35; }
+
+    .ap-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .btn-ap {
+      display: inline-block;
+      padding: 10px 12px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 1px solid rgba(0,0,0,.12);
+      background: #0aa0a8;
+      color: #fff;
+    }
+    .btn-ap.sec { background: #fff; color: #111; }
+    .tag {
+      display: inline-block;
+      font-size: 12px;
+      padding: 6px 10px;
+      border-radius: 999px;
+      background: rgba(10,160,168,.12);
+      border: 1px solid rgba(10,160,168,.25);
+      font-weight: 700;
+    }
+
+    .ap-steps { margin-top: 24px; }
+    .ap-steps h2 { margin-bottom: 10px; }
+    .step {
+      padding: 14px;
+      border-radius: 14px;
+      background: #fff;
+      border: 1px solid rgba(0,0,0,.06);
+      box-shadow: 0 10px 30px rgba(0,0,0,.06);
+      margin-bottom: 12px;
+    }
+    .step .topline {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .step .topline h3 { margin: 0; }
+    .step ul { margin: 10px 0 0; padding-left: 18px; }
+    .step li { margin: 6px 0; }
+
+    .mini-note {
+      background: rgba(0,0,0,.04);
+      border: 1px dashed rgba(0,0,0,.18);
+      border-radius: 12px;
+      padding: 12px;
+      margin-top: 12px;
+    }
+
+    .ap-footer {
+      text-align: center;
+      opacity: .85;
+      padding: 18px 10px;
+      margin-top: 18px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header-interno">
+  <div class="logo-container">
+    <a href="../homepage.html">
+      <img src="../imagens/logos/logo.png" class="logo" alt="Logo da Cidade">
+    </a>
+    <h1>Guia de Apresentação — End City</h1>
+  </div>
+
+  <div class="acoes-header">
+    <div class="search-bar">
+      <input type="text" id="search-input" placeholder="Buscar...">
+      <button onclick="searchContent()">🔍</button>
+    </div>
+
+    
+  </div>
+</header>
+
+<div class="ap-wrap">
+
+  <section class="secao ap-hero">
+    <h1>Roteiro completo (pra não esquecer nada)</h1>
+    <p>
+      Siga em ordem. Em cada etapa tem o que falar + botão pra abrir a página certa.
+      No final tem checklist de XAMPP/DB e uma rota “modo rápido” se o tempo apertar.
+    </p>
+  </section>
+
+  <section class="secao">
+    <h2>Atalhos rápidos</h2>
+    <div class="ap-grid">
+
+      <div class="ap-card">
+        <h3>🗺️ Mapa / Home</h3>
+        <p>Entrada principal do projeto: mapa interativo + acesso às páginas.</p>
+        <div class="ap-actions">
+          <a class="btn-ap" href="../homepage.html">Abrir Home (Mapa)</a>
+          <span class="tag">Começo</span>
+        </div>
+      </div>
+
+      <div class="ap-card">
+        <h3>📊 Indicadores (Dashboard)</h3>
+        <p>Mostra os KPIs puxando do MySQL via API PHP (tempo real / banco).</p>
+        <div class="ap-actions">
+          <a class="btn-ap" href="indicadores.html">Abrir Indicadores</a>
+          <span class="tag">Banco/SQL</span>
+        </div>
+      </div>
+
+      <div class="ap-card">
+        <h3>🏦 BankEnd (Banco do morador)</h3>
+        <p>Fluxo de economia: saldo, imposto, transferências e registros.</p>
+        <div class="ap-actions">
+          <a class="btn-ap" href="bankend.html">Abrir BankEnd</a>
+          <a class="btn-ap sec" href="bankend_app.html">Abrir BankEnd • App</a>
+        </div>
+      </div>
+
+      <div class="ap-card">
+        <h3>🧾 Cartório (CRUD)</h3>
+        <p>Registro geral + criar/editar/excluir morador, ligado às estruturas e indicadores.</p>
+        <div class="ap-actions">
+          <a class="btn-ap" href="../sites_estruturas/tecnologia_governo/cartorio.html">Abrir Cartório</a>
+          <span class="tag">CRUD</span>
+        </div>
+      </div>
+
+      <div class="ap-card">
+        <h3>🏛️ Prefeitura (leis + feedback)</h3>
+        <p>Centro administrativo: leis/regras da cidade e canal de feedback para melhorias.</p>
+        <div class="ap-actions">
+          <a class="btn-ap" href="../sites_estruturas/tecnologia_governo/prefeitura.html">Abrir Prefeitura</a>
+          <a class="btn-ap sec" href="info_cidade.html">Info da Cidade</a>
+        </div>
+      </div>
+
+      <div class="ap-card">
+        <h3>🏙️ Estruturas (índice)</h3>
+        <p>Página que lista áreas e direciona para as 45 estruturas do projeto.</p>
+        <div class="ap-actions">
+          <a class="btn-ap" href="estruturas.html">Abrir Estruturas</a>
+          <span class="tag">45 estruturas</span>
+        </div>
+      </div>
+
+      <div class="ap-card">
+        <h3>🧳 Turismo</h3>
+        <p>Página turística / visita à cidade (vibe de portal real).</p>
+        <div class="ap-actions">
+          <a class="btn-ap" href="turismo.html">Abrir Turismo</a>
+        </div>
+      </div>
+
+      <div class="ap-card">
+        <h3>🏅 Créditos</h3>
+        <p>Equipe (5 integrantes), ferramentas, bibliotecas, agradecimento à profª Marianna Rossi.</p>
+        <div class="ap-actions">
+          <a class="btn-ap" href="creditos.html">Abrir Créditos</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="secao ap-steps" id="roteiro">
+    <h2>Roteiro em ordem (o que falar + o que demonstrar)</h2>
+
+    <div class="step">
+      <div class="topline">
+        <h3>1) Abertura — “O que é End City?”</h3>
+        <a class="btn-ap" href="../homepage.html">Abrir Home</a>
+      </div>
+      <ul>
+        <li>Explique que é uma cidade simulada com <strong>mapa + estruturas + economia + governo</strong>.</li>
+        <li>Mostre o mapa interativo e diga que cada ícone leva para uma estrutura.</li>
+        <li>Fale que o projeto usa <strong>MySQL + PHP APIs + JS</strong> para integrar o site com o banco.</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <div class="topline">
+        <h3>2) Estruturas — “A cidade tem 45 estruturas organizadas por áreas”</h3>
+        <a class="btn-ap" href="estruturas.html">Abrir Estruturas</a>
+      </div>
+      <ul>
+        <li>Mostre a página de estruturas (áreas: Saúde, Educação, Energia, Segurança...)</li>
+        <li>Abra 1 ou 2 exemplos rápidos (abaixo tem sugestão).</li>
+      </ul>
+
+      <div class="mini-note">
+        <strong>Sugestões de exemplos pra abrir rápido:</strong><br>
+        • Hospital (Saúde) → indicadores de investimento/arrecadação/funcionários<br>
+        • Usina (Energia) → mostra área e dados oficiais<br>
+        • Limpeza pública (Meio ambiente) → cidade viva
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="topline">
+        <h3>3) Uma estrutura por dentro — “Dados oficiais + funcionários da estrutura”</h3>
+        <a class="btn-ap" href="../sites_estruturas/saude/hospital.html">Abrir Hospital</a>
+      </div>
+      <ul>
+        <li>Mostre a seção <strong>Dados oficiais (Banco de Dados)</strong> e o status.</li>
+        <li>Mostre “Funcionários / Moradores que trabalham aqui” (nome, idade, salário, cargo).</li>
+        <li>Explique que isso vem de API (`estrutura.php`) e do vínculo via `estrutura_id` do morador.</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <div class="topline">
+        <h3>4) Indicadores da cidade — “Os KPIs são calculados no SQL e exibidos no dashboard”</h3>
+        <a class="btn-ap" href="indicadores.html">Abrir Indicadores</a>
+      </div>
+      <ul>
+        <li>Mostre investimento/arrecadação/população/idade média.</li>
+        <li>Mostre massa salarial e rankings (mais rico/maior salário).</li>
+        <li>Fale: “Aqui é a prova de que o site está integrado ao banco.”</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <div class="topline">
+        <h3>5) Cartório — “Registro Geral + CRUD (criar/editar/excluir)”</h3>
+        <a class="btn-ap" href="../sites_estruturas/tecnologia_governo/cartorio.html">Abrir Cartório</a>
+      </div>
+      <ul>
+        <li>Mostre a tabela geral com paginação, busca e ordenação.</li>
+        <li>Crie (ou edite) um morador <strong>ao vivo</strong> e mostre que atualiza.</li>
+        <li>Abra de novo os indicadores e comprove impacto (ex.: maior salário / massa salarial).</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <div class="topline">
+        <h3>6) BankEnd — “Economia funcionando: saldo, imposto, transferências”</h3>
+        <a class="btn-ap" href="bankend.html">Abrir BankEnd</a>
+      </div>
+      <ul>
+        <li>Mostre que o morador tem saldo e salário.</li>
+        <li>Mostre imposto automático (5%) e registro de transações.</li>
+        <li>Se der tempo: faça 1 transferência pequena para mostrar atualização de saldo.</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <div class="topline">
+        <h3>7) Prefeitura — “Leis, regras e feedbacks para melhoria da cidade”</h3>
+        <a class="btn-ap" href="../sites_estruturas/tecnologia_governo/prefeitura.html">Abrir Prefeitura</a>
+      </div>
+      <ul>
+        <li>Mostre as leis principais: imposto 5%, salário mínimo, segurança, LGPD.</li>
+        <li>Mostre o campo de feedback (envio com sucesso).</li>
+        <li>Fale que a cidade tem “governança + transparência”.</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <div class="topline">
+        <h3>8) Info da cidade — “Resumo: morar em End City”</h3>
+        <a class="btn-ap" href="info_cidade.html">Abrir Info da Cidade</a>
+      </div>
+      <ul>
+        <li>Benefícios, custo de vida, regras e por que morar na cidade.</li>
+        <li>Use como “encerramento” antes dos créditos.</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <div class="topline">
+        <h3>9) Turismo — “Cidade viva e convidativa”</h3>
+        <a class="btn-ap" href="turismo.html">Abrir Turismo</a>
+      </div>
+      <ul>
+        <li>Mostre pontos turísticos e a ideia de visita/experiência.</li>
+      </ul>
+    </div>
+
+    <div class="step">
+      <div class="topline">
+        <h3>10) Créditos — “Equipe, ferramentas e agradecimentos”</h3>
+        <a class="btn-ap" href="creditos.html">Abrir Créditos</a>
+      </div>
+      <ul>
+        <li>Mostre os 5 integrantes e o que cada um fez.</li>
+        <li>Fale que as imagens foram geradas por IA (Gemini/ChatGPT) e o código com apoio do ChatGPT Plus.</li>
+        <li>Agradeça a Profª Marianna Rossi.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="secao">
+    <h2>Checklist antes de apresentar (não esquecer!)</h2>
+    <div class="ap-card">
+      <ul>
+        <li>✅ Abrir XAMPP e dar <strong>Start</strong> em <strong>Apache</strong> e <strong>MySQL</strong></li>
+        <li>✅ Confirmar que o banco “end_city” (ou o nome que você usa) está OK</li>
+        <li>✅ Abrir a Home: <strong>site_cidade/homepage.html</strong> (ou via localhost)</li>
+        <li>✅ Testar rápido: Indicadores carregando + Cartório carregando</li>
+        <li>✅ Ter um CPF de morador pronto pra demonstrar BankEnd/Cartório</li>
+        <li>✅ Se a página “travou”: CTRL + F5</li>
+      </ul>
+
+      <div class="mini-note">
+        <strong>Modo rápido (se tiver pouco tempo):</strong><br>
+        Home (Mapa) → Indicadores → Cartório (CRUD) → BankEnd → Prefeitura (leis/feedback) → Créditos
+      </div>
+    </div>
+  </section>
+
+  <footer class="ap-footer">
+    © End City — Guia de Apresentação (use como roteiro oficial)
+  </footer>
+
+</div>
+
+<script src="../script.js"></script>
+</body>
+</html>

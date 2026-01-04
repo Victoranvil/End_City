@@ -1,0 +1,9 @@
+# XAMPP / ambiente local
+*.sql
+*.log
+
+# Configurações locais
+.env
+
+# Cache
+node_modules/

@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prefeitura de End City - End City</title>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="../../CSS/estruturas.css">
+    
+    <link rel="icon" href="../../imagens/logos/logo.png">
+    
+</head>
+<body>
+
+<!-- ================= CABEÇALHO DA PÁGINA INTERNA ================= -->
+<header class="header-interno">
+
+    <!-- LOGO -->
+    <div class="logo-container">
+        <a href="../../homepage.html">
+            <img src="../../imagens/logos/logo.png" class="logo" alt="Logo da Cidade">
+        </a>
+        <h1>Prefeitura de End City</h1>
+    </div>
+
+    <div class="acoes-header">
+
+        <!-- Busca + tema -->
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Buscar...">
+            <button onclick="searchContent()">🔍</button>
+        </div>
+
+        <!-- Botão modo escuro -->
+        <button id="toggle-theme" class="theme-btn">🌙</button>
+
+        <!-- Botão voltar -->
+        <a href="../../homepage.html" class="btn-voltar">⬅ Voltar</a>
+    </div>
+</header>
+
+
+<!-- ================= IMAGEM DA ESTRUTURA ================= -->
+<section class="secao imagem-estrutura">
+    <img src="../../imagens/estruturas/prefeitura.png" alt="Imagem de Prefeitura de End City">
+</section>
+
+
+<!-- ================= RESUMO ================= -->
+<section class="secao resumo">
+    <h2>Sobre a Prefeitura</h2>
+    <p>
+        A <strong>Prefeitura</strong> é o coração administrativo de End City: coordena áreas, orçamento, obras e serviços públicos.
+    </p>
+    <p>
+        Também recebe impostos (5% do salário) e direciona recursos para manter água, energia, internet e infraestrutura.
+    </p>
+</section>
+
+
+<!-- ================= INFORMAÇÕES GERAIS ================= -->
+<section class="secao informacoes">
+    <h2>Informações da Estrutura</h2>
+
+    <ul>
+        <li><strong>Endereço:</strong> Praça Cívica, nº 1 – Centro</li>
+        <li><strong>Gestão:</strong> Governo de End City</li>
+        <li><strong>Prefeito:</strong> (Victor Hugo da Silva) – Prefeito Municipal</li>
+        <li><strong>Horário:</strong> 08h às 17h</li>
+        <li><strong>Serviços:</strong> Gestão, orçamento, leis e obras</li>
+    </ul>
+</section>
+
+
+<!-- ================= SERVIÇOS ================= -->
+<section class="secao servicos">
+    <h2>Serviços Disponíveis</h2>
+    <ul>
+        <li>Gestão de áreas</li>
+        <li>Orçamento e impostos</li>
+        <li>Planejamento urbano</li>
+        <li>Leis e votações (simulação)</li>
+    </ul>
+</section>
+    <!-- ================= DADOS OFICIAIS (BANCO DE DADOS) ================= -->
+    <section class="secao dados-db" data-estrutura-id="35">
+        <h2>Dados oficiais (Banco de Dados)</h2>
+
+        <div class="grid-cards">
+            <div class="card-info">
+                <h3>🏷️ Área</h3>
+                <p id="db-area">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>💰 Investimento</h3>
+                <p id="db-investimento">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>🏦 Arrecadação</h3>
+                <p id="db-arrecadacao">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👥 Funcionários (Planejado)</h3>
+                <p id="db-func-planejados">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👤 Funcionários (Reais)</h3>
+                <p id="db-func-reais">Carregando...</p>
+            </div>
+
+            <div class="card-info destaque">
+                <h3>📌 Status</h3>
+                <p id="db-status">Carregando...</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao">
+        <h2>Funcionários</h2>
+        <div id="lista-moradores-estrutura">
+            <p>Carregando...</p>
+        </div>
+    </section>
+
+    <section class="secao leis-endcity" id="leis">
+  <h2>Carta de Leis e Regras de End City</h2>
+  <p class="subtexto">
+    Conjunto oficial de regras de convivência, economia e proteção de dados. Documento acadêmico para fins de simulação.
+  </p>
+
+  <div class="grid-cards">
+
+    <div class="card-info destaque">
+      <h3>📌 Lei 01 — Imposto Unificado (5%)</h3>
+      <p>
+        Todo morador empregado contribui com <strong>5% do salário</strong> em imposto unificado.
+        O valor é destinado à Prefeitura para custear serviços essenciais (água, energia, internet, limpeza e segurança).
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>💼 Lei 02 — Salário mínimo municipal</h3>
+      <p>
+        O salário mínimo municipal é definido em <strong>EC$ 2.500</strong>.
+        Estruturas podem pagar acima do mínimo conforme cargo, complexidade e demanda.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>🏦 Lei 03 — BankEnd como sistema oficial</h3>
+      <p>
+        O <strong>BankEnd</strong> é o banco digital oficial de End City. Transações, impostos e registros financeiros
+        devem ocorrer preferencialmente pela plataforma para garantir rastreabilidade e auditoria acadêmica.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>🔍 Lei 04 — Transparência e auditoria</h3>
+      <p>
+        Toda movimentação financeira deve gerar registro de transação (extrato). A Prefeitura pode auditar fluxos
+        para prevenir fraudes e manter a coerência econômica do projeto.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>🛡️ Lei 05 — Segurança e resposta rápida</h3>
+      <p>
+        Serviços emergenciais são centralizados no <strong>Disque 200</strong>. A Central 24h é responsável por triagem
+        e acionamento de Delegacia, Bombeiros e Saúde conforme o tipo de ocorrência.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>📷 Lei 06 — Monitoramento e limites de vigilância</h3>
+      <p>
+        A Central de Monitoramento utiliza câmeras em áreas públicas para segurança. É proibido o uso de monitoramento
+        para perseguição, exposição pública, discriminação ou qualquer finalidade fora da segurança urbana.
+      </p>
+    </div>
+
+    <div class="card-info destaque">
+      <h3>🔐 Lei 07 — Proteção de Dados (LGPD)</h3>
+      <p>
+        End City adota princípios compatíveis com a <strong>LGPD (Lei 13.709/2018)</strong>:
+        coleta mínima, finalidade específica, acesso restrito, segurança e transparência.
+        Dados de moradores devem ser usados apenas para fins administrativos e acadêmicos do projeto.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>👤 Lei 08 — Identidade e registro no Cartório</h3>
+      <p>
+        Todo morador deve estar registrado no <strong>Cartório</strong> com CPF e dados básicos.
+        O Cartório é o órgão responsável por manter o cadastro e alterações (ex.: troca de nome).
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>🏠 Lei 09 — Endereço residencial obrigatório</h3>
+      <p>
+        Todo morador deve possuir uma <strong>residência registrada</strong> (rua + número). O objetivo é organizar
+        a logística urbana e serviços essenciais (água, energia, correios, emergências).
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>🧑‍🏭 Lei 10 — Vínculo de trabalho e função (cargo)</h3>
+      <p>
+        A moradia em End City exige vínculo com uma estrutura (emprego). Cada morador deve ter <strong>cargo</strong>
+        compatível com a estrutura onde atua, respeitando coerência salarial e necessidade operacional.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>⚖️ Lei 11 — Conduta e convivência</h3>
+      <p>
+        É proibido assédio, discriminação, violência, vandalismo e perturbação do bem-estar coletivo.
+        Infrações geram advertência, multa administrativa e possível suspensão de benefícios do sistema.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>🧾 Lei 12 — Obrigações financeiras e contas públicas</h3>
+      <p>
+        Serviços públicos são financiados pelo imposto unificado e arrecadações das estruturas.
+        A inadimplência intencional (fraude/sonegação simulada) pode resultar em bloqueio temporário de operações no BankEnd.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>🌱 Lei 13 — Meio ambiente e descarte correto</h3>
+      <p>
+        Lixo deve ser descartado nos contêineres oficiais. É proibido despejo irregular.
+        A Limpeza Pública recolhe em ciclos definidos e o descumprimento pode gerar multa municipal.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>⚡ Lei 14 — Uso consciente de energia e água</h3>
+      <p>
+        A Distribuidora de Água e a Distribuidora de Energia monitoram consumo e mantêm planos de continuidade.
+        Desperdício extremo ou sabotagem é infração grave.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>🏥 Lei 15 — Saúde e prioridade de atendimento</h3>
+      <p>
+        Atendimento emergencial é prioridade no Hospital. A Farmácia e Indústria Farmacêutica asseguram abastecimento.
+        Tentativas de fraude em receitas/medicamentos são infração grave.
+      </p>
+    </div>
+
+    <div class="card-info destaque">
+      <h3>🚫 Lei 16 — Penalidades (escala)</h3>
+      <p>
+        Infrações seguem escala: <strong>(1) Advertência</strong> → <strong>(2) Multa</strong> → <strong>(3) Suspensão de acessos</strong>
+        → <strong>(4) Desligamento do vínculo</strong> (em casos graves). Toda penalidade deve ser registrada (simulação administrativa).
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>🧑‍⚖️ Lei 17 — Direito de defesa</h3>
+      <p>
+        O morador tem direito a contestar penalidades via protocolo na Prefeitura, com análise administrativa e resposta em prazo definido.
+      </p>
+    </div>
+
+    <div class="card-info">
+      <h3>📌 Lei 18 — Atualização das leis</h3>
+      <p>
+        As leis podem ser revisadas pela Prefeitura com base em indicadores, feedbacks e necessidades do projeto.
+        Alterações devem ser publicadas e comunicadas aos moradores.
+      </p>
+    </div>
+
+  </div>
+
+
+</section>
+
+    <!-- ================= FEEDBACK PARA A PREFEITURA ================= -->
+<section class="secao feedback-prefeitura">
+    <h2>📨 Enviar feedback para a Prefeitura</h2>
+    <p>
+        Tem alguma sugestão para melhorar a cidade ou encontrou algum problema no site?
+        Escreva abaixo e envie para a Prefeitura.
+    </p>
+
+    <div class="feedback-box">
+        <label for="feedback-tipo"><strong>Tipo de mensagem</strong></label>
+        <select id="feedback-tipo">
+            <option value="Melhoria na cidade">🏙️ Melhoria na cidade</option>
+            <option value="Problema no site">🛠️ Problema no site</option>
+            <option value="Sugestão geral">💡 Sugestão geral</option>
+            <option value="Outro">📌 Outro</option>
+        </select>
+
+        <label for="feedback-texto"><strong>Sua mensagem</strong></label>
+        <textarea id="feedback-texto" rows="6" placeholder="Digite aqui sua ideia, sugestão ou problema..."></textarea>
+
+        <div class="feedback-acoes">
+            <button id="btn-enviar-feedback" class="btn-feedback">Enviar</button>
+            <button id="btn-limpar-feedback" class="btn-feedback secundario" type="button">Limpar</button>
+        </div>
+
+        <p id="msg-feedback" class="msg-admin"></p>
+    </div>
+</section>
+
+
+    
+<!-- ================= RODAPÉ ================= -->
+<footer class="footer">
+    © 2025 End City – Prefeitura de End City
+</footer>
+
+<!-- Script -->
+<script src="../../script.js"></script>
+<script src="../../javascript/estrutura.js"></script>
+<script src="../../javascript/creditos.js"></script>
+
+
+<!-- ================= Função ================= -->
+<script>
+  (function () {
+    const btnEnviar = document.getElementById("btn-enviar-feedback");
+    const btnLimpar = document.getElementById("btn-limpar-feedback");
+    const txt = document.getElementById("feedback-texto");
+    const tipo = document.getElementById("feedback-tipo");
+    const msg = document.getElementById("msg-feedback");
+
+    if (!btnEnviar || !txt || !msg || !tipo) return;
+
+    function setMsg(text, ok = true) {
+      msg.textContent = text;
+      msg.style.color = ok ? "green" : "crimson";
+    }
+
+    btnEnviar.addEventListener("click", () => {
+      const texto = (txt.value || "").trim();
+      const categoria = (tipo.value || "").trim();
+
+      if (texto.length < 10) {
+        setMsg("❌ Escreva uma mensagem com pelo menos 10 caracteres.", false);
+        return;
+      }
+
+      // Salva localmente (opcional, mas deixa bem “real” na apresentação)
+      const lista = JSON.parse(localStorage.getItem("endcity_feedbacks") || "[]");
+      lista.push({
+        tipo: categoria,
+        texto,
+        data: new Date().toISOString()
+      });
+      localStorage.setItem("endcity_feedbacks", JSON.stringify(lista));
+
+      setMsg("✅ Enviado com sucesso! A Prefeitura recebeu sua mensagem.", true);
+
+      // limpa o campo depois de enviar
+      txt.value = "";
+
+      // some sozinho
+      setTimeout(() => setMsg(""), 3500);
+    });
+
+    if (btnLimpar) {
+      btnLimpar.addEventListener("click", () => {
+        txt.value = "";
+        setMsg("");
+      });
+    }
+  })();
+</script>
+
+
+</body>
+</html>

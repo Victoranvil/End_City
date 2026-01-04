@@ -1,0 +1,393 @@
+/* ===================================
+   ESTILO GLOBAL
+=================================== */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    color: #222;
+    transition: background 0.3s, color 0.3s;
+}
+
+.dark-mode {
+    background: #111;
+    color: #fff;
+}
+
+/* ===================================
+   CABEÇALHO INTERNO
+=================================== */
+.header-interno {
+    background: #02cbda;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 30px;
+    color: white;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container img {
+    width: 60px;
+}
+
+.logo-container h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+/* AÇÕES DO HEADER */
+.acoes-header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Comandos para o ícone de pesquisa - buscar */
+
+/* Posição do campo de busca */
+.search-bar {
+    float: right;
+    margin-top: 0px;
+    margin-right: 0px;
+}
+
+/*tamanho do campo de busca */
+.search-bar input {
+    padding: 5px;
+}
+
+.search-bar button {
+    padding: 5px;
+    background-color: #555;
+    color: white;
+    border: none;
+}
+
+.highlight {
+    background-color: yellow; /* Cor de fundo para destacar a palavra */
+    font-weight: bold;         /* Deixar em negrito */
+}
+
+.theme-btn {
+    font-size: 22px;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-voltar {
+    background: white;
+    color: #02cbda;
+    padding: 8px 14px;
+    font-weight: bold;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* ===================================
+   SEÇÕES
+=================================== */
+.secao {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+}
+
+.dark-mode .secao {
+    background: #222;
+}
+
+/* IMAGEM PRINCIPAL */
+.imagem-estrutura img {
+    width: 700px;     /* ajusta o tamanho exato  */
+    height: auto;     /* mantém a proporção da imagem */
+    display: block;   /* necessário para centralizar */
+    margin: 0 auto;   /* centraliza completamente */
+    border-radius: 15px;
+}
+
+/* LISTAS */
+.informacoes ul li,
+.servicos ul li {
+    margin: 6px 0;
+    font-size: 18px;
+}
+
+.lista-profissionais {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.categoria {
+    background: #e2f9ff;
+    padding: 15px;
+    border-radius: 12px;
+    width: calc(50% - 20px);
+}
+
+.dark-mode .categoria {
+    background: #333;
+}
+
+.categoria h3 {
+    margin-top: 0;
+}
+
+/* RODAPÉ */
+.footer {
+    text-align: center;
+    padding: 20px;
+    background: #02cbda;
+    color: white;
+    margin-top: 40px;
+}
+
+/* ================= CARTÓRIO (TABELA EXCEL) ================= */
+
+.tabela-container {
+  overflow-x: auto;
+  margin-top: 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* ===== Cartório: estilo Excel (bordas/células) ===== */
+
+.tabela-cartorio {
+  width: 100%;
+  border-collapse: collapse; /* junta as bordas igual Excel */
+  background: #fff;
+  font-size: 15px;
+  border: 1px solid #d9d9d9; /* borda externa */
+}
+
+.tabela-cartorio th,
+.tabela-cartorio td {
+  border: 1px solid #d9d9d9; /* borda de cada célula */
+  padding: 10px 12px;
+  vertical-align: middle;
+}
+
+.tabela-cartorio thead th {
+  background: #00a0ac;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 0.4px;
+}
+
+/* “zebra” mais suave estilo planilha */
+.tabela-cartorio tbody tr:nth-child(even) {
+  background: #fafafa;
+}
+
+.tabela-cartorio tbody tr:hover {
+  background: #e6f7f9;
+}
+
+/* coluna de número (#) */
+.tabela-cartorio th.col-idx,
+.tabela-cartorio td.col-idx {
+  width: 64px;
+  text-align: center;
+  font-weight: 700;
+  background: #f3f3f3;
+}
+
+/* CPF com fonte de sistema */
+.tabela-cartorio td.col-cpf {
+  font-family: Consolas, monospace;
+}
+
+/* alinhar dinheiro à direita */
+.tabela-cartorio td.col-money {
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* container com borda bonita */
+.tabela-container {
+  overflow-x: auto;
+  margin-top: 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* ===== Admin Cartório ===== */
+.admin-cartorio{
+  display:grid;
+  grid-template-columns: 1fr 1fr;
+  gap:16px;
+  margin-top:14px;
+}
+
+.admin-box{
+  background:#fff;
+  border:1px solid #d9d9d9;
+  border-radius:12px;
+  padding:16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.06);
+}
+
+.admin-box h3{
+  margin-top:0;
+}
+
+.admin-box label{
+  display:block;
+  margin-top:10px;
+  font-weight:700;
+  font-size:13px;
+  opacity:0.9;
+}
+
+.admin-box input{
+  width:100%;
+  padding:10px 12px;
+  border-radius:10px;
+  border:1px solid #ccc;
+  margin-top:6px;
+}
+
+.admin-box button{
+  margin-top:12px;
+  padding:10px 12px;
+  border:0;
+  border-radius:10px;
+  background:#00a0ac;
+  color:#fff;
+  font-weight:800;
+  cursor:pointer;
+}
+
+.admin-box button.danger{
+  background:#c0392b;
+}
+
+.msg-admin{
+  margin-top:10px;
+  font-weight:700;
+}
+
+/* ===== Botao da tabela dos moradores ===== */
+
+.btn-mini{
+  padding:8px 10px;
+  border-radius:10px;
+  border:1px solid #ccc;
+  background:#fff;
+  cursor:pointer;
+  font-weight:700;
+}
+
+/* ===== Cartorio ===== */
+.filtro-cartorio{
+  margin: 12px 0 16px;
+}
+.filtro-cartorio input{
+  width: min(520px, 100%);
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  outline: none;
+}
+
+.paginacao-cartorio{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:12px;
+  margin:16px 0 6px;
+}
+#pagina-info{
+  font-weight:700;
+}
+
+/* Lista de moradores da estrutura (visual bonito) */
+.lista-moradores {
+  display: grid;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.morador-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 14px;
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 12px;
+  background: rgba(255,255,255,.9);
+}
+
+.morador-info strong {
+  font-size: 16px;
+}
+
+.morador-info small {
+  display: block;
+  opacity: .8;
+  margin-top: 2px;
+}
+
+.morador-salario {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+
+/*prefeitura*/
+
+.feedback-box {
+  background: #fff;
+  border-radius: 12px;
+  padding: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+  max-width: 900px;
+}
+
+.feedback-box textarea,
+.feedback-box select {
+  width: 100%;
+  margin-top: 6px;
+  margin-bottom: 14px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-family: inherit;
+}
+
+.feedback-acoes {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.btn-feedback {
+  background: #00a0ac;
+  color: #fff;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.btn-feedback.secundario {
+  background: #333;
+}
+
+

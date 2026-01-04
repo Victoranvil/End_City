@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Municipal Aurora - End City</title>
+
+    <!-- CSS externo -->
+    <link rel="stylesheet" href="../../CSS/estruturas.css">
+    <link rel="icon" href="../../imagens/logos/logo.png">
+</head>
+
+<body>
+
+    <!-- ================= CABEÇALHO DA PÁGINA INTERNA ================= -->
+    <header class="header-interno">
+
+        <!-- LOGO -->
+        <div class="logo-container">
+            <a href="../../homepage.html">
+                <img src="../../imagens/logos/logo.png" class="logo" alt="Logo da Cidade">
+            </a>
+            <h1>Hospital Municipal Aurora</h1>
+        </div>
+
+        <div class="acoes-header">
+
+            <!-- Busca + tema -->
+            <div class="search-bar">
+                <input type="text" id="search-input" placeholder="Buscar...">
+                <button onclick="searchContent()">🔍</button>
+            </div>
+
+            <!-- Botão modo escuro -->
+            <button id="toggle-theme" class="theme-btn">🌙</button>
+
+            <!-- Botão voltar -->
+            <a href="../../homepage.html" class="btn-voltar">⬅ Voltar</a>
+        </div>
+    </header>
+
+
+    <!-- ================= IMAGEM DA ESTRUTURA ================= -->
+    <section class="secao imagem-estrutura">
+        <img src="../../imagens/estruturas/hospital.jpg" alt="Imagem de Hospital Municipal Aurora">
+    </section>
+
+
+    <!-- ================= RESUMO ================= -->
+    <section class="secao resumo">
+        <h2>Sobre o Hospital</h2>
+        <p>
+            O <strong>Hospital Municipal Aurora</strong> é a principal unidade de saúde de End City, responsável por
+            atendimentos de emergência, internações e procedimentos especializados.
+        </p>
+        <p>
+            Conta com equipes médicas altamente qualificadas, tecnologia de ponta e integração direta com a indústria
+            farmacêutica da cidade, garantindo atendimento rápido, eficiente e humanizado.
+        </p>
+    </section>
+
+
+    <!-- ================= INFORMAÇÕES GERAIS ================= -->
+    <section class="secao informacoes">
+        <h2>Informações da Estrutura</h2>
+
+        <ul>
+            <li><strong>Endereço:</strong> Rua Vital Brasil, nº 101 – Distrito Central</li>
+            <li><strong>Dono:</strong> Administração Pública de End City</li>
+            <li><strong>Capacidade:</strong> 120 leitos</li>
+            <li><strong>Emergência 24h:</strong> Sim (telefone: 777)</li>
+        </ul>
+    </section>
+
+    <!-- ================= SERVIÇOS ================= -->
+    <section class="secao servicos">
+        <h2>Serviços Disponíveis</h2>
+        <ul>
+            <li>Atendimento de emergência 24h</li>
+            <li>UTI adulto</li>
+            <li>Centro cirúrgico</li>
+            <li>Internação geral</li>
+            <li>Laboratório próprio</li>
+            <li>Raio-X e tomografia</li>
+        </ul>
+    </section>
+
+
+
+    <!-- ================= DADOS OFICIAIS (BANCO DE DADOS) ================= -->
+    <section class="secao dados-db" data-estrutura-id="1">
+        <h2>Dados oficiais (Banco de Dados)</h2>
+
+        <div class="grid-cards">
+            <div class="card-info">
+                <h3>🏷️ Área</h3>
+                <p id="db-area">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>💰 Investimento</h3>
+                <p id="db-investimento">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>🏦 Arrecadação</h3>
+                <p id="db-arrecadacao">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👥 Funcionários (Planejado)</h3>
+                <p id="db-func-planejados">Carregando...</p>
+            </div>
+
+            <div class="card-info">
+                <h3>👤 Funcionários (Reais)</h3>
+                <p id="db-func-reais">Carregando...</p>
+            </div>
+
+            <div class="card-info destaque">
+                <h3>📌 Status</h3>
+                <p id="db-status">Carregando...</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao">
+        <h2>Funcionários</h2>
+        <div id="lista-moradores-estrutura">
+            <p>Carregando...</p>
+        </div>
+    </section>
+
+
+    
+    <!-- ================= RODAPÉ ================= -->
+    <footer class="footer">
+        © 2025 End City – Hospital Municipal Aurora
+    </footer>
+
+    <!-- Script -->
+    <script src="../../script.js"></script>
+    <script src="../../javascript/estrutura.js"></script>
+
+
+</body>
+
+</html>

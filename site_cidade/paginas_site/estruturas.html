@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>End City • Estruturas da Cidade</title>
+
+  <link rel="stylesheet" href="../style.css" />
+  <link rel="icon" href="../imagens/logos/logo.png" />
+</head>
+
+<body>
+
+<header class="header-interno">
+  <div class="logo-container">
+    <a href="../homepage.html">
+      <img src="../imagens/logos/logo.png" class="logo" alt="Logo End City">
+    </a>
+    <h1>Estruturas de End City</h1>
+  </div>
+
+ 
+  <!-- Busca + tema -->
+        <div class="search-bar">
+            <input type="text" id="search-input" placeholder="Buscar...">
+            <button onclick="searchContent()">🔍</button>
+        </div>
+</header>
+
+<section class="secao resumo">
+  <h2>Mapa completo de estruturas</h2>
+  <p>
+    Esta página reúne todas as estruturas oficiais de End City, organizadas por área. Clique em uma estrutura
+    para abrir a página correspondente e acessar informações, serviços e dados do local.
+  </p>
+
+  <div class="cta-dupla" style="margin-top: 14px;">
+    <a class="btn-cta" href="../homepage.html#mapa">🗺️ Abrir mapa interativo</a>
+    <a class="btn-cta secundario" href="info_cidade.html">📌 Informações da cidade</a>
+  </div>
+</section>
+
+<!-- ===== Navegação rápida por área ===== -->
+<section class="secao">
+  <h2>Navegação rápida</h2>
+  <p class="subtexto">Clique para ir direto para a área desejada.</p>
+
+  <div class="grid-cards estruturas-menu">
+    <a class="card-info link-card" href="#saude"><h3>🩺 Saúde</h3><p>Hospital, Farmácia, Indústria</p></a>
+    <a class="card-info link-card" href="#educacao"><h3>📚 Educação</h3><p>Escola, Universidade, Biblioteca</p></a>
+    <a class="card-info link-card" href="#seguranca"><h3>🛡️ Segurança</h3><p>Delegacia, Bombeiros, Central</p></a>
+    <a class="card-info link-card" href="#alimentos"><h3>🌾 Alimentos</h3><p>Fazendas, Indústria, Mercado</p></a>
+    <a class="card-info link-card" href="#energia"><h3>⚡ Energia</h3><p>Hidráulica, Eólica, Solar, Cinética</p></a>
+    <a class="card-info link-card" href="#transporte"><h3>🚆 Transporte</h3><p>Terminal, Oficina, Base, Aeroporto</p></a>
+    <a class="card-info link-card" href="#comercio"><h3>🏪 Comércio</h3><p>Centro, Restaurante, Banco, Correios</p></a>
+    <a class="card-info link-card" href="#moradia"><h3>🏠 Moradia</h3><p>Residências, Construtora</p></a>
+    <a class="card-info link-card" href="#meioambiente"><h3>🌿 Meio Ambiente</h3><p>Água, Energia, Limpeza</p></a>
+    <a class="card-info link-card" href="#tecnologia"><h3>💻 Tecnologia</h3><p>Prefeitura, Cartório, TI</p></a>
+    <a class="card-info link-card" href="#lazer"><h3>🎡 Lazer</h3><p>Praça, Shopping, Academia, Estádio...</p></a>
+  </div>
+</section>
+
+<!-- ===== LISTA POR ÁREA ===== -->
+<section class="secao" id="saude">
+  <h2>🩺 Saúde</h2>
+  <p class="subtexto">Estruturas responsáveis por atendimento, medicamentos e indústria farmacêutica.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/saude/hospital.html">🏥 Hospital</a>
+    <a class="item-estrutura" href="../sites_estruturas/saude/farmacia.html">💊 Farmácia</a>
+    <a class="item-estrutura" href="../sites_estruturas/saude/industria_farmaceutica.html">🧪 Indústria Farmacêutica</a>
+  </div>
+</section>
+
+<section class="secao" id="educacao">
+  <h2>📚 Educação</h2>
+  <p class="subtexto">Formação básica, ensino superior e acesso público ao conhecimento.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/educacao/escola.html">🏫 Escola</a>
+    <a class="item-estrutura" href="../sites_estruturas/educacao/universidade.html">🎓 Universidade</a>
+    <a class="item-estrutura" href="../sites_estruturas/educacao/biblioteca.html">📖 Biblioteca Pública</a>
+  </div>
+</section>
+
+<section class="secao" id="seguranca">
+  <h2>🛡️ Segurança</h2>
+  <p class="subtexto">Proteção, emergência e resposta rápida integrada.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/seguranca/delegacia.html">🚓 Delegacia</a>
+    <a class="item-estrutura" href="../sites_estruturas/seguranca/bombeiros.html">🚒 Bombeiros</a>
+    <a class="item-estrutura" href="../sites_estruturas/seguranca/central_monitoramento.html">🖥️ Central de Monitoramento</a>
+    <a class="item-estrutura" href="../sites_estruturas/seguranca/central_24h.html">📞 Central 24h</a>
+    <a class="item-estrutura" href="../sites_estruturas/seguranca/defesa_civil.html">🧯 Defesa Civil</a>
+  </div>
+</section>
+
+<section class="secao" id="alimentos">
+  <h2>🌾 Produção de Alimentos</h2>
+  <p class="subtexto">Autossuficiência alimentar com produção agrícola, pecuária e distribuição.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/producao_alimentos/fazenda_agricola.html">🚜 Fazenda Agrícola</a>
+    <a class="item-estrutura" href="../sites_estruturas/producao_alimentos/fazenda_pecuaria.html">🐄 Fazenda Pecuária</a>
+    <a class="item-estrutura" href="../sites_estruturas/producao_alimentos/industria_alimenticia.html">🏭 Indústria Alimentícia</a>
+    <a class="item-estrutura" href="../sites_estruturas/producao_alimentos/mercado_central.html">🛒 Mercado</a>
+  </div>
+</section>
+
+<section class="secao" id="energia">
+  <h2>⚡ Energia</h2>
+  <p class="subtexto">Geração autônoma e limpa: hidráulica, eólica, solar e cinética.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/energia/usina_hidreletrica.html">🌊 Usina Hidráulica</a>
+    <a class="item-estrutura" href="../sites_estruturas/energia/usina_eolica.html">🌬️ Usina Eólica</a>
+    <a class="item-estrutura" href="../sites_estruturas/energia/usina_solar.html">☀️ Usina Solar</a>
+    <a class="item-estrutura" href="../sites_estruturas/energia/energia_cinetica.html">🚴 Energia Cinética</a>
+  </div>
+</section>
+
+<section class="secao" id="transporte">
+  <h2>🚆 Transporte</h2>
+  <p class="subtexto">Mobilidade urbana, manutenção, logística e transporte aéreo.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/transporte/terminal_urbano.html">🚌 Terminal Urbano</a>
+    <a class="item-estrutura" href="../sites_estruturas/transporte/oficina_mecanica.html">🔧 Oficina Mecânica</a>
+    <a class="item-estrutura" href="../sites_estruturas/transporte/posto_eletrico.html">🔋 Posto Elétrico</a>
+    <a class="item-estrutura" href="../sites_estruturas/transporte/base_caminhoneiros.html">🚚 Base de Caminhoneiros</a>
+    <a class="item-estrutura" href="../sites_estruturas/transporte/aeroporto.html">✈️ Aeroporto</a>
+  </div>
+</section>
+
+<section class="secao" id="comercio">
+  <h2>🏪 Comércio e Serviços</h2>
+  <p class="subtexto">Distribuição, serviços essenciais e economia centralizada.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/comercio/centro_comercial.html">🏬 Centro Comercial</a>
+    <a class="item-estrutura" href="../sites_estruturas/comercio/restaurante.html">🍽️ Restaurante</a>
+    <a class="item-estrutura" href="../sites_estruturas/comercio/banco.html">🏦 Banco (BankEnd)</a>
+    <a class="item-estrutura" href="../sites_estruturas/comercio/correios.html">📦 Correios</a>
+  </div>
+</section>
+
+<section class="secao" id="moradia">
+  <h2>🏠 Moradia</h2>
+  <p class="subtexto">Organização habitacional e registro dos cidadãos.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/moradia/residencias.html">🏘️ Residências</a>
+    <a class="item-estrutura" href="../sites_estruturas/moradia/construtora.html">🏗️ Construtora</a>
+  </div>
+</section>
+
+<section class="secao" id="meioambiente">
+  <h2>🌿 Meio Ambiente e Limpeza</h2>
+  <p class="subtexto">Tratamento, distribuição e limpeza urbana para equilíbrio ecológico.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/meio_ambiente/distribuidora_de_agua.html">💧 Distribuidora de Água Potável</a>
+    <a class="item-estrutura" href="../sites_estruturas/meio_ambiente/distribuidora_de_energia.html">⚡ Distribuidora de Energia</a>
+    <a class="item-estrutura" href="../sites_estruturas/meio_ambiente/limpeza_publica.html">🧹 Limpeza Pública</a>
+  </div>
+</section>
+
+<section class="secao" id="tecnologia">
+  <h2>💻 Tecnologia e Governança</h2>
+  <p class="subtexto">Administração da cidade, registros oficiais e inovação.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/tecnologia_governo/cartorio.html">📑 Cartório</a>
+    <a class="item-estrutura" href="../sites_estruturas/tecnologia_governo/prefeitura.html">🏛️ Prefeitura</a>
+    <a class="item-estrutura" href="../sites_estruturas/tecnologia_governo/inovacao.html">🧠 Centro de Inovação</a>
+    <a class="item-estrutura" href="../sites_estruturas/tecnologia_governo/provedor_de_internet.html">📡 Provedora de Internet (Starlink)</a>
+    <a class="item-estrutura" href="../sites_estruturas/tecnologia_governo/datacenter.html">🗃️ Data Center</a>
+  </div>
+</section>
+
+<section class="secao" id="lazer">
+  <h2>🎡 Lazer e Comunicação</h2>
+  <p class="subtexto">Cultura, esporte, entretenimento e comunicação oficial.</p>
+
+  <div class="lista-estruturas">
+    <a class="item-estrutura" href="../sites_estruturas/lazer_comunicacao/praca.html">🌳 Praça</a>
+    <a class="item-estrutura" href="../sites_estruturas/lazer_comunicacao/shopping.html">🛍️ Shopping</a>
+    <a class="item-estrutura" href="../sites_estruturas/lazer_comunicacao/academia.html">🏋️ Academia</a>
+    <a class="item-estrutura" href="../sites_estruturas/lazer_comunicacao/estadio.html">🏟️ Estádio</a>
+    <a class="item-estrutura" href="../sites_estruturas/lazer_comunicacao/cachoeira.html">🏞️ Cachoeira</a>
+    <a class="item-estrutura" href="../sites_estruturas/lazer_comunicacao/pescaria.html">🎣 Área de Pesca</a>
+    <a class="item-estrutura" href="../sites_estruturas/lazer_comunicacao/radio_jornalismo.html">📻 Rádio e Jornalismo</a>
+  </div>
+</section>
+
+<footer class="footer">
+  © 2025 End City • Estruturas da Cidade
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

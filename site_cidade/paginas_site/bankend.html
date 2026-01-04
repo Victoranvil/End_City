@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BankEnd • Banco Digital de End City</title>
+
+  <link rel="stylesheet" href="../style.css" />
+</head>
+<body>
+
+  <header class="header-interno">
+    <div class="logo-container">
+      <a href="../homepage.html">
+        <img src="../imagens/logos/logo.png" class="logo" alt="Logo End City">
+      </a>
+      <h1>BankEnd</h1>
+    </div>
+
+    
+  </header>
+
+  <section class="secao resumo">
+    <h2>Bem-vindo ao BankEnd</h2>
+    <p>
+      O <strong>BankEnd</strong> é o banco digital oficial de End City. Aqui os moradores movimentam
+      seus saldos em <strong>EndCash</strong> e contribuem com o desenvolvimento da cidade.
+    </p>
+
+    <div class="cards-indicadores" style="margin-top:16px;">
+      <div class="card-indicador">
+        <h3>Área exclusiva para moradores</h3>
+        <p style="font-size:14px;font-weight:600;">Faça login com Nome + CPF</p>
+        <button class="theme-btn" id="btn-entrar" style="margin-top:10px;">Entrar no App</button>
+      </div>
+
+      <div class="card-indicador destaque">
+        <h3>Investir na cidade</h3>
+        <p style="font-size:14px;font-weight:600;">Qualquer pessoa pode contribuir</p>
+        <button class="theme-btn" id="btn-investir" style="margin-top:10px;">Investir</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGIN (modal simples) -->
+  <section class="secao" id="box-login" style="display:none;">
+    <h2>Login do Morador</h2>
+    <div class="card-indicador">
+      <label>Nome</label><br>
+      <input id="login-nome" type="text" placeholder="Ex: Sérgio Tanaka" style="width:100%;padding:10px;margin:8px 0;">
+      <label>CPF (senha)</label><br>
+      <input id="login-cpf" type="text" placeholder="000.000.000-00" style="width:100%;padding:10px;margin:8px 0;">
+      <button class="theme-btn" id="btn-login">Entrar</button>
+      <p id="login-msg" style="margin-top:10px;"></p>
+    </div>
+  </section>
+
+  <!-- INVESTIR (modal simples) -->
+  <section class="secao" id="box-investir" style="display:none;">
+    <h2>Investir em End City</h2>
+    <div class="card-indicador">
+      <label>Área</label><br>
+      <select id="inv-area" style="width:100%;padding:10px;margin:8px 0;"></select>
+
+      <label>Valor (R$)</label><br>
+      <input id="inv-valor" type="number" min="1" step="1" placeholder="Ex: 500" style="width:100%;padding:10px;margin:8px 0;">
+
+      <button class="theme-btn" id="btn-enviar-invest">Confirmar Investimento</button>
+      <p id="inv-msg" style="margin-top:10px;"></p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    © 2025 End City – BankEnd (Demo Acadêmica)
+  </footer>
+
+  <script src="../script.js"></script>
+  <script src="../javascript/bankend.js"></script>
+</body>
+</html>

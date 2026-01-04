@@ -1,0 +1,687 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eeeeee;
+    color: #222;
+}
+
+/* -------- CABEÇALHO -------- */
+
+header {
+    text-align: center;
+    padding: 20px 0;
+    background: #00a0ac;
+    color: white;
+   
+}
+
+h2 {
+    text-align: center;
+}
+/*Botao tema escuro*/
+
+.tema-escuro {
+    float: left;
+    margin-top: -50px;
+    margin-right: 0px;
+}
+
+.tema-escuro button {
+    background: none;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+/* Comandos para o ícone de pesquisa - buscar */
+
+/* Posição do campo de busca */
+.search-bar {
+    float: right;
+    margin-top: -50px;
+    margin-right: 0px;
+}
+
+/*tamanho do campo de busca */
+.search-bar input {
+    padding: 5px;
+}
+
+.search-bar button {
+    padding: 5px;
+    background-color: #555;
+    color: white;
+    border: none;
+}
+
+.highlight {
+    background-color: yellow; /* Cor de fundo para destacar a palavra */
+    font-weight: bold;         /* Deixar em negrito */
+}
+
+
+/* Mudando a fonte do titulo e o background também */
+h1 {       
+    font-family: Baskerville OlD Face, sans-serif;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+    background-color: #ffffff;
+    color: black;
+    padding: 10px 0;
+    font-size: 50px;
+    margin: 0px 0;
+
+}
+
+.logo {
+    max-width: 150px;
+    text-align: center;
+    padding: 0; /* remove espaçamento extra */
+    margin-bottom: -40px; /* pode ajustar: -20, -30, -50... */
+}
+
+.slogan {
+    
+    font-size: 18px;
+    margin-top: 10px;
+    font-size: 20px;
+    background-color: #00a0ac;
+    color: rgb(255, 255, 255);
+}
+
+.icone-banco {
+    position: absolute;
+    right: 20px;
+    top: 40px;
+}
+
+.icone-banco img {
+    width: 40px;
+}
+
+/* -------- NAV -------- */
+
+.atalhos ul {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+    margin-top: 20px;
+    
+}
+
+.atalhos a {
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+/* -------- BUSCA E TEMA -------- */
+
+.top-buttons {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 15px;
+}
+
+
+.tema-botao {
+    font-size: 22px;
+    padding: 5px 10px;
+    cursor: pointer;
+    
+}
+
+/* -------- SEÇÕES -------- */
+
+.secao {
+    width: 80%;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 30px;
+    
+}
+
+/* Carrossel */
+.carrossel {
+    position: relative; /* Para posicionar os botões de navegação */
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    max-width: 800px; /* Ajuste o tamanho conforme necessário */
+    margin: auto;
+}
+
+.slide {
+    flex: 0 0 100%; /* Faz com que cada slide ocupe 100% da largura */
+    text-align: center;
+    display: none; /* Esconde todos os slides inicialmente */
+}
+
+.slide img {
+    max-width: 500px;
+    
+    height: auto;
+    object-fit: cover; /* Para manter as imagens com proporções consistentes */
+}
+
+/* Botões de navegação */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+/* Para visibilidade dos slides */
+.slide.active {
+    display: block; /* Mostra apenas o slide ativo */
+}
+
+/* -------- MAPA -------- */
+
+.mapa-wrapper {
+    width: 100%;
+    height: 600px; /* você pode aumentar */
+    overflow: hidden; /* impede que o mapa "vaze" da área */
+    border-radius: 10px;
+}
+
+.mapa-container {
+    position: relative;
+    display: inline-block;
+}
+
+.mapa {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* Área que segura cada estrutura */
+.icone-estrutura {
+    position: absolute;
+    transform: translate(-50%, -50%);
+    opacity: 1; /*faz o icone sumir do mapa*/
+    transition: 0.3s; /*o icone aparece quando passo o mouse por cima*/
+    display: flex;
+    align-items: center;
+    gap: 8px; /* espaço entre o ícone e o texto */
+}
+
+/* Ícone */
+.icone-estrutura img {
+    width: 30px;
+}
+
+/* Texto ao lado direito */
+.nome-estrutura {
+    opacity: 0;
+    pointer-events: none; /* evita interferência no hover */
+    transition: opacity 0.2s ease;
+
+    color: white;
+    font-weight: bold;
+    font-size: 20px;
+    -webkit-text-stroke: 2px black;
+    text-shadow: 1px 1px 2px black;
+}
+
+
+/* AGORA SOMENTE a estrutura acende quando o mouse está nela */
+
+.icone-estrutura:hover .nome-estrutura {
+    opacity: 1;
+}
+
+
+/* -------- INDICADORES -------- */
+
+.indicadores-box {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.indicador-item {
+    background: #ddd;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+/* -------- TEMA ESCURO -------- */
+
+.dark-mode {
+    background: #111;
+    color: white;
+}
+.dark-mode h1 { 
+    background-color: #222;
+    color: white;
+}
+
+.dark-mode .indicador-item {
+    background: #464646;
+    color: white;
+}
+.dark-mode .slogan {
+    background-color: #000000;
+    color: rgb(255, 255, 255);
+}
+.dark-mode .secao {
+    background: #222;
+}
+
+.dark-mode header {
+    background: black;
+    
+}
+
+.dark-mode .redes_sociais { 
+    background: #111;
+}
+
+.dark-mode .blog {
+   background-color: #000000;
+   color: rgb(255, 255, 255);
+}
+*Design das midias sociais*/
+
+.social_div {
+    background: #00a0ac;
+    color: white;
+  
+}
+
+.redes_sociais {
+    background-color: #00a0ac;
+    color: white;
+    padding: 20px 0;
+
+}
+
+
+/* Redes sociais alinhadas à esquerda */
+.links-sociais {
+    display: flex;
+    flex-direction: column;  /* Organiza os itens na vertical */
+    align-items: flex-start; /* Alinha os ícones e links à esquerda */
+    gap: 5px;                /* Pequeno espaçamento entre os itens */
+    margin-bottom: 20px;     /* Distância do blog */
+
+}
+
+/* Ícones e textos das redes sociais */
+.links-sociais div {
+    display: flex;
+    align-items: center;  /* Alinha o ícone com o texto */
+    gap: 8px;             /* Espaço entre o ícone e o nome */
+    
+}
+
+.links-sociais img {
+    width: 24px;         /* Tamanho do ícone */
+    height: auto;
+}
+
+.links-sociais a {
+    font-size: 14px;     /* Ajusta o tamanho do texto */
+    color: rgb(255, 255, 255);
+    text-decoration: none; /* Remove o sublinhado do link */
+    font-weight: bold;
+}
+
+/* Blog centralizado com logo ao lado direito */
+.blog {
+    display: flex;
+    justify-content: center;  /* Centraliza o conteúdo */
+    align-items: center;      /* Mantém alinhado verticalmente */
+    gap: 1px;                /* Espaço entre o texto e a logo */
+    text-align: center;       /* Garante que o texto fique centralizado */
+    background-color: #ffffff; /* Cor de fundo dos subtitulos */
+    padding: 10px;
+    text-align: center;
+    color: rgb(0, 0, 0);
+    padding: 20px 0;
+   
+}
+
+/* Tamanho da logo do blog */
+.blog img {
+    
+    width: 2%;    /* Ajuste conforme necessário */
+    height: auto;
+}
+/*(FUNCIONALIDADES DO JAVASCRIPT)==========================================================================================================================================================================================================================*/
+
+/* Estilo para o botão de Voltar */
+#btnVoltar {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    background-color: #333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#btnVoltar:hover {
+    background-color: #555;
+}
+
+
+/* Carrossel */
+.carrossel {
+    position: relative; /* Para posicionar os botões de navegação */
+    display: flex;
+    overflow: hidden;
+    width: 100%;
+    max-width: 800px; /* Ajuste o tamanho conforme necessário */
+    margin: auto;
+}
+
+.slide {
+    flex: 0 0 100%; /* Faz com que cada slide ocupe 100% da largura */
+    text-align: center;
+    display: none; /* Esconde todos os slides inicialmente */
+}
+
+.slide img {
+    width: 100%;
+    height: auto;
+    object-fit: cover; /* Para manter as imagens com proporções consistentes */
+}
+
+/* Botões de navegação */
+.prev, .next {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 18px;
+    
+}
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+/* Para visibilidade dos slides */
+.slide.active {
+    display: block; /* Mostra apenas o slide ativo */
+}
+
+.footer-links {
+    margin-bottom: 10px;
+}
+
+.footer-links a {
+    margin: 0 10px;
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: white;
+}
+
+
+/*(PAGINA DE INDICADORES E DASHBOARDS) ==========================================================================================================================================================================================================================*/
+
+
+/* ====== DASHBOARD ====== */
+.cards-indicadores{
+  display:grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap:16px;
+  margin-top:18px;
+}
+
+.card-indicador{
+  background:#fff;
+  border-radius:14px;
+  padding:16px 18px;
+  box-shadow:0 10px 22px rgba(0,0,0,.08);
+  border:1px solid rgba(0,0,0,.06);
+  border-left:6px solid #00a0ac;
+}
+
+.card-indicador h3{
+  margin:0 0 10px 0;
+  font-size:14px;
+  opacity:.8;
+}
+
+.card-indicador p{
+  margin:0;
+  font-size:22px;
+  font-weight:800;
+}
+
+
+
+.linha-ranking{
+  background:#fff;
+  border:1px solid rgba(0,0,0,.06);
+  border-radius:14px;
+  padding:12px 14px;
+  margin:10px 0;
+  box-shadow:0 8px 18px rgba(0,0,0,0.06);
+}
+
+.rk-top{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:12px;
+  margin-bottom:10px;
+}
+
+.rk-top span{
+  font-weight:700;
+  opacity:.9;
+}
+
+.rk-bar{
+  height:10px;
+  background:rgba(0,0,0,0.10);
+  border-radius:999px;
+  overflow:hidden;
+}
+
+.rk-fill{
+  height:100%;
+  background:#00a0ac;
+  border-radius:999px;
+}
+
+/* canvas mais “arrumado” */
+canvas{
+  background:#fff;
+  border:1px solid rgba(0,0,0,.06);
+  border-radius:14px;
+  padding:10px;
+  box-shadow:0 8px 18px rgba(0,0,0,0.06);
+}
+
+/* ===== Blocos novos (Leis / Economia / Créditos) ===== */
+.subtexto {
+  margin-top: 6px;
+  opacity: 0.85;
+  font-size: 14px;
+}
+
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 16px;
+}
+
+.card-info {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+  border: 1px solid rgba(0,0,0,0.06);
+}
+
+.card-info h3 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+}
+
+.card-info p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+.card-info.destaque {
+  border: 2px solid rgba(0,160,172,0.35);
+  background: rgba(0,160,172,0.06);
+}
+
+.cta-linha {
+  margin-top: 16px;
+  display: flex;
+  justify-content: flex-start;
+}
+
+.cta-dupla {
+  margin-top: 16px;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.btn-cta {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: 700;
+  background: #00a0ac;
+  color: #fff;
+  transition: 0.2s;
+}
+
+.btn-cta:hover {
+  filter: brightness(0.95);
+  transform: translateY(-1px);
+}
+
+.btn-cta.secundario {
+  background: #222;
+}
+
+/* Responsivo */
+@media (max-width: 980px) {
+  .grid-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (max-width: 620px) {
+  .grid-cards {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Estruturas: menu + lista ===== */
+.estruturas-menu .link-card {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.estruturas-menu .link-card:hover {
+  transform: translateY(-2px);
+  transition: 0.2s;
+  filter: brightness(0.98);
+}
+
+.lista-estruturas {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin-top: 14px;
+}
+
+.item-estrutura {
+  display: block;
+  text-decoration: none;
+  background: #fff;
+  padding: 12px 14px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.07);
+  border: 1px solid rgba(0,0,0,0.06);
+  color: #222;
+  font-weight: 700;
+}
+
+.item-estrutura:hover {
+  background: rgba(0,160,172,0.06);
+  border-color: rgba(0,160,172,0.35);
+  transform: translateY(-1px);
+  transition: 0.2s;
+}
+
+@media (max-width: 700px) {
+  .lista-estruturas { grid-template-columns: 1fr; }
+}
+
+
+/*Home page - Paragrafo carrossel*/
+.slide-link{
+  display:block;
+  text-decoration:none;
+  color:inherit;
+  padding:14px;
+  border-radius:16px;
+  border:1px solid rgba(0,0,0,.08);
+  background:#fff;
+  transition:transform .15s ease, box-shadow .15s ease;
+}
+.slide-link:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 25px rgba(0,0,0,.10);
+}
+.slide-link img{
+  width:100%;
+  height:auto;
+  border-radius:12px;
+  display:block;
+}
+.slide-cta{
+  display:inline-block;
+  margin-top:8px;
+  font-weight:700;
+}
